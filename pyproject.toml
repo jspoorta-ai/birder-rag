@@ -1,0 +1,36 @@
+[project]
+name = "dutch-birds-rag"
+version = "0.1.0"
+description = "A RAG assistant that helps identify and answer questions about birds found in the Netherlands, grounded in Wikipedia species accounts."
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    # Ingestion
+    "requests>=2.32.3",
+    "beautifulsoup4>=4.12.3",
+    # Retrieval: minsearch is the keyword baseline, Qdrant the vector approach.
+    # The fastembed extra keeps embeddings local without pulling in torch.
+    "minsearch>=0.0.2",
+    "qdrant-client[fastembed]>=1.12.1",
+    # Generation and LLM-as-judge evaluation
+    "openai>=1.57.0",
+    # Interface
+    "streamlit>=1.41.1",
+    # Monitoring sink that Grafana reads from
+    "psycopg2-binary>=2.9.10",
+    # Eval bookkeeping and dashboards
+    "pandas>=2.2.3",
+    "tqdm>=4.67.1",
+    "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+]
+
+[tool.uv]
+# Exact versions live in uv.lock, which is committed. Reviewers run
+# `uv sync --frozen` and get byte-identical dependencies.
+package = false

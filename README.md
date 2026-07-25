@@ -1,2 +1,59 @@
 # birder-rag
+
 RAG assistant for birders, especially beginners. Describe what you saw (size, colors, markings, behavior, location) and get grounded identification help plus facts.
+
+## Problem statement
+
+A beginner gets a few seconds with an unfamiliar bird, then has to work from
+fragments: sparrow-sized, brown, rusty-red cap, hopping under a hedge in an
+Amsterdam park. Turning that into a species name is where beginners get stuck.
+
+Why the existing options don't help:
+
+- **Field guides** are organised taxonomically — you need to know the family
+  first, which is exactly what a beginner doesn't.
+- **Photo and sound apps** (Merlin, ObsIdentify) work well, but only if the bird
+  stayed put long enough to capture.
+- **Asking an LLM directly** gives fluent, sourceless answers biased toward North
+  American species, because that's what dominates English birding text online.
+
+**What this does.** You describe the bird in free text. The system retrieves
+matching passages from Wikipedia species accounts for the regularly occurring
+birds of the Netherlands, and an LLM answers using only those passages, with
+links to the sources. It also answers direct questions about a named species —
+diet, breeding, habitat, migration.
+
+**Why RAG and not just an LLM:**
+
+- **Grounding** — every claim traces to a retrieved passage, and the system can
+  say the corpus doesn't cover something instead of inventing a field mark.
+- **Scoping** — the knowledge base holds only species recorded in the
+  Netherlands, ruling out confident suggestions of American birds that have never
+  occurred here.
+
+**What this version does not do:**
+
+- No ID from photos or audio — text descriptions only.
+- No illustrations.
+- No live sightings yet, and its sense of seasonality is only as good as what the
+  source articles state.
+- The output is a shortlist to check against a proper guide, not a determination.
+
+**Planned extension.** A live sightings lookup (eBird API) would let the
+assistant weight candidates by what has actually been reported near you recently,
+and give it a real sense of season — a bird plausible in October may be absent in
+May. That turns the flow agentic: retrieve from the knowledge base, then call out
+for current observations. Deliberately out of scope for the first version.
+
+### Example queries
+
+```
+Small brown bird with a rusty red cap, hopping on the ground under a hedge in a
+city park. About sparrow-sized.
+
+Black and white wading bird with a long orange bill, on the mudflats, very noisy.
+
+Do bearded reedlings stay in the Netherlands over winter?
+
+What's the difference between a marsh tit and a willow tit?
+```
