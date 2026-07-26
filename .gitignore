@@ -233,3 +233,8 @@ __marimo__/
 # Build cache, not a deliverable — the committed artifacts are the JSON
 # exports in data/.
 .dlt_pipeline/
+
+# Embedded local Qdrant store (retrieval/qdrant_index.py's default when no
+# --qdrant-url is given). Rebuildable from data/*.json in seconds; not a
+# deliverable either.
+.qdrant_local/
