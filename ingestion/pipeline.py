@@ -10,7 +10,11 @@ Run:
     uv run python -m ingestion.pipeline --limit 120
 
 The output files are committed to the repo so reviewers can run the project
-without re-fetching Wikipedia/IOC or owning a copy of BIRDBASE/AVONET.
+without re-fetching Wikipedia/IOC. BIRDBASE/AVONET's source xlsx files are
+also vendored under data/raw/ (figshare blocks automated downloads with a
+bot challenge - see CLAUDE.md), so a fresh clone needs no manual download
+step either; --birdbase-path/--avonet-path exist mainly for pointing at a
+newer version of either file if one is ever released.
 """
 
 from __future__ import annotations

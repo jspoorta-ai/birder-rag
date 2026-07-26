@@ -223,10 +223,11 @@ __marimo__/
 # and can be reused across sessions.
 .inspect/
 
-# Manually-downloaded third-party source files (BIRDBASE, AVONET — figshare
-# blocks automated fetches, see CLAUDE.md/plan notes). Multi-MB, uncertain
-# redistribution rights — not committed.
-data/raw/
+# data/raw/ (BIRDBASE, AVONET xlsx) is deliberately NOT ignored - figshare
+# blocks automated fetches (AWS WAF bot challenge, confirmed unworkable from
+# any CLI client), so these are vendored in the repo instead of gitignored,
+# to keep the ingestion pipeline fully reproducible from a fresh clone with
+# no manual download step. See CLAUDE.md for the reachability findings.
 
 # dlt's own duckdb working store + pipeline state for the ingestion pipeline.
 # Build cache, not a deliverable — the committed artifacts are the JSON

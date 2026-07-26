@@ -59,7 +59,14 @@ What's the difference between a marsh tit and a willow tit?
 ```
 
 ## Data Sources
-- Wikipedia, starting from [List of birds of the European Netherlands](https://en.wikipedia.org/wiki/List_of_birds_of_the_European_Netherlands)
-- [BIRDBASE: A Global Dataset of Avian Biogeography, Conservation, Ecology and Life History Traits](https://www.nature.com/articles/s41597-025-05615-3), with its associated [xlsx file](https://springernature.figshare.com/ndownloader/files/55634729)
-- [IOC World Bird List v15.2](https://www.worldbirdnames.org/new/ioc-lists/master-list-2/) with its [Master list](https://worldbirdnames.org/master_ioc_list_v15.2.xlsx) and the [Multilingual Version](https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx)
-- [Dataset: AVONET](https://opentraits.org/datasets/avonet)
+- Wikipedia, starting from [List of birds of the European Netherlands](https://en.wikipedia.org/wiki/List_of_birds_of_the_European_Netherlands) — fetched live, no setup needed.
+- [BIRDBASE: A Global Dataset of Avian Biogeography, Conservation, Ecology and Life History Traits](https://www.nature.com/articles/s41597-025-05615-3), with its associated [xlsx file](https://springernature.figshare.com/ndownloader/files/55634729) — figshare blocks automated downloads, so this file is vendored at `data/raw/birdbase.xlsx` for reproducibility.
+- [IOC World Bird List v15.2, Multilingual Version](https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx) (scientific/English/Dutch name crosswalk) — fetched live, no setup needed.
+- [AVONET: morphological, ecological and geographical data for all birds](https://opentraits.org/datasets/avonet) (Tobias et al. 2022) — beak/wing/tail/tarsus morphology. Also figshare-hosted and blocked from automated download, so also vendored at `data/raw/avonet.xlsx`.
+
+### Data licensing / attribution
+
+- **BIRDBASE** — Neate-Clegg et al. (2025). *BIRDBASE: A Global Dataset of Avian Biogeography, Conservation, Ecology and Life History Traits.* Scientific Data. https://doi.org/10.1038/s41597-025-05615-3. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vendored file is unmodified; the ingestion pipeline reads only a subset of columns (body mass, primary habitat, primary diet, migratory status, clutch size, nest type).
+- **AVONET** — Tobias et al. (2022). *AVONET: morphological, ecological and geographical data for all birds.* Ecology Letters. https://doi.org/10.1111/ele.13898. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vendored file is unmodified; the pipeline reads only morphology columns (beak, wing, tail, tarsus measurements).
+- **IOC World Bird List** — Gill, F., D. Donsker & P. Rasmussen (Eds). *IOC World Bird List (v15.2).* https://doi.org/10.14344/IOC.ML.15.2. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Wikipedia** — species article text, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Per-species source links are shown alongside any answer that draws on them.
