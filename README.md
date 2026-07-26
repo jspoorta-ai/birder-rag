@@ -57,3 +57,9 @@ Do bearded reedlings stay in the Netherlands over winter?
 
 What's the difference between a marsh tit and a willow tit?
 ```
+
+## Data Sources
+- Wikipedia, starting from [List of birds of the European Netherlands](https://en.wikipedia.org/wiki/List_of_birds_of_the_European_Netherlands)
+- [BIRDBASE: A Global Dataset of Avian Biogeography, Conservation, Ecology and Life History Traits](https://www.nature.com/articles/s41597-025-05615-3), with its associated [xlsx file](https://springernature.figshare.com/ndownloader/files/55634729)
+- [IOC World Bird List v15.2](https://www.worldbirdnames.org/new/ioc-lists/master-list-2/) with its [Master list](https://worldbirdnames.org/master_ioc_list_v15.2.xlsx) and the [Multilingual Version](https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx)
+- [Dataset: AVONET](https://opentraits.org/datasets/avonet)

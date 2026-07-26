@@ -1,0 +1,9 @@
+species in scope        : 120
+wikipedia fetch failures : 0
+ioc join misses          : 3
+birdbase join misses     : 4
+avonet join misses       : 6
+
+ioc unmatched: Eurasian dotterel, Kentish plover, Little ringed plover
+birdbase unmatched: Black-headed gull, Eurasian dotterel, Great skua, Mediterranean gull
+avonet unmatched: Black-headed gull, Eurasian dotterel, Great auk, Great skua, Mediterranean gull, Tundra bean-goose

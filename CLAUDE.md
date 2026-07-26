@@ -76,9 +76,39 @@ Not done: everything else (indexing, evaluation, RAG, UI, monitoring, Docker).
 stubbed responses. First real run is unverified.
 
 **`ingest.py`'s fetch/chunk logic still needs to move into a dlt pipeline**
-(decided 2026-07-25, not yet built). The current module is a bare script —
-fine for the offline tests, but it needs a dlt resource/pipeline wrapper
-before it counts as automated ingestion for the rubric.
+(decided 2026-07-25, confirmed 2026-07-26 — dlt is a scoring requirement per
+the user's cohort rubric, not just nice-to-have). Not yet built. The current
+module is a bare script — fine for the offline tests, but it needs a dlt
+resource/pipeline wrapper before it counts as automated ingestion.
+
+**Two more data sources added to scope (2026-07-26):**
+- **IOC Multilingual World Bird List** (worldbirdnames.org, CC BY 3.0) —
+  scientific-name → common-name crosswalk across languages, Dutch included.
+  Replaces the Wikipedia-langlinks approach to Dutch names: curated instead of
+  best-effort. Only extract scientific name + English + Dutch columns.
+- **BIRDBASE** (Neate-Clegg et al. 2025, Scientific Data / Nature, DOI
+  10.1038/s41597-025-05615-3) — 78 traits for all 11,589 world species, keyed
+  by scientific name. Only extract: body mass, primary habitat, primary diet,
+  movement/migratory status, clutch size, nest type. This is the fix for a real
+  gap in the Wikipedia-only corpus: prose has no comparable size/habitat/diet
+  data, and movement status gives real seasonality without a live API call.
+
+**Both are local files, not live fetches.** The sandbox that built ingest.py so
+far could not reach worldbirdnames.org or figshare.com (network allowlist), so
+these were never downloaded or column-verified in session — structure is
+inferred from documentation, not confirmed. The user is downloading both xlsx
+files manually. Treat them as a dlt filesystem/local resource, not an HTTP
+resource. **Expect a few species to fail to join across taxonomies** (IOC v15.1
+vs Clements 2024 vs HBW v9.1 vs Wikipedia's own species boundaries sometimes
+disagree) — not a bug if a handful out of ~120 species don't match.
+
+**Architecture decision (2026-07-26): stays RAG, do not flatten structured data
+into prose-only chunks.** Use BIRDBASE fields as filterable metadata
+(minsearch `numeric_fields`/`keyword_fields`, Qdrant payload filters) alongside
+one short natural-language summary line per species — not as the only channel.
+Vector/keyword search over prose is right for the fuzzy "what did I see"
+matching; exact trait facts (is it migratory, how heavy) belong in filterable
+fields, not embedded prose, or retrieval recall silently misses them.
 
 ## Gotchas
 

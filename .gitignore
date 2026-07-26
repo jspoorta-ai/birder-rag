@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Scratch: .inspect/ holds throwaway downloaded data (multi-MB source xlsx
+# files) and is gitignored wholesale. .scratch/ holds throwaway *code* (e.g.
+# one-off inspection scripts) and is deliberately NOT ignored, so it survives
+# and can be reused across sessions.
+.inspect/
+
+# Manually-downloaded third-party source files (BIRDBASE, AVONET — figshare
+# blocks automated fetches, see CLAUDE.md/plan notes). Multi-MB, uncertain
+# redistribution rights — not committed.
+data/raw/
+
+# dlt's own duckdb working store + pipeline state for the ingestion pipeline.
+# Build cache, not a deliverable — the committed artifacts are the JSON
+# exports in data/.
+.dlt_pipeline/
