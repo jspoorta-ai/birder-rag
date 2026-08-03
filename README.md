@@ -122,17 +122,15 @@ See the [working notes](birder-rag-project-context.md) why certain tools and tec
 
 | Feature | What this project does |
 |---|---|
-| Problem description | See "Problem statement" above. |
+| Problem description | See "[Problem statement](#problem-statement)" above. |
 | Retrieval flow | Both a knowledge base (`retrieval/`: minsearch, Qdrant, and a hybrid RRF fusion) and an LLM (`gpt-4o-mini` via `rag/pipeline.py`) are used together. |
 | Retrieval evaluation | Keyword, vector, and hybrid retrieval are all evaluated against 600 synthetic ground-truth questions (`eval/retrieval_eval.py`; results in `data/retrieval_eval_report.txt`). Qdrant (vector) won on both hit-rate and MRR and is the default retriever. |
 | LLM evaluation | Two prompt variants (`concise`, `detailed`) are compared via LLM-as-judge over 30 sampled questions (`eval/llm_eval.py`; results in `data/llm_eval_report.txt`). `detailed` won 17-9 (4 ties) and is the default. |
 | Interface | Streamlit UI (`app.py`). |
 | Ingestion pipeline | Automated via `dlt`, not a bare script (`ingestion/pipeline.py`), see "Data Sources" for the four joined sources. |
-| Monitoring | User feedback (👍/👎) captured to Postgres (`monitoring/db.py`), plus a 5-panel Grafana dashboard (`docker/grafana/dashboards/birder_rag.json`): feedback split, queries over time, avg response time, cost per query, and relevance (top match score) distribution. |
+| Monitoring feedback | User feedback (👍/👎) captured to Postgres (`monitoring/db.py`), plus a 5-panel Grafana dashboard (`docker/grafana/dashboards/birder_rag.json`): feedback split, queries over time, avg response time, cost per query, and relevance (top match score) distribution. |
+| Monitoring traces | OpenTelemetry tracing (`monitoring/tracing.py`, instrumented in `rag/pipeline.py`) exports retrieval/generation latency spans to Grafana Tempo. |
 | Containerization | Full stack in `docker-compose.yml`: app, Qdrant, Postgres, Grafana, Tempo, `docker compose up -d --build` runs everything. |
 | Reproducibility | `uv sync --frozen` against the committed `uv.lock` pins every dependency version. Ingestion outputs and both vendored trait xlsx files are committed, so a fresh clone needs no manual steps. |
 | Best practices: hybrid search | `retrieval/hybrid.py` implements Reciprocal Rank Fusion over minsearch + Qdrant, evaluated alongside the other two approaches in `eval/retrieval_eval.py`. |
 
-Not attempted: document re-ranking, query rewriting, cloud deployment.
-
-Beyond the course material: OpenTelemetry tracing (`monitoring/tracing.py`, instrumented in `rag/pipeline.py`) exports retrieval/generation latency spans to Grafana Tempo, additive to the Postgres-backed feedback dashboard above, not a replacement for it.
