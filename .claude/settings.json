@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker exec *)",
+      "Bash(curl -s -u admin:admin http://localhost:3000/api/datasources)",
+      "Bash(curl -s -u admin:admin http://localhost:3000/api/search?type=dash-db)",
+      "Bash(curl -s -u admin:admin -X POST http://localhost:3000/api/ds/query -H 'Content-Type: application/json' -d '{ *)"
+    ]
+  }
+}
