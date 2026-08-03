@@ -12,6 +12,7 @@ datasources:
     secureJsonData:
       password: birder
     jsonData:
+      database: birder
       sslmode: disable
       postgresVersion: 1600
 
