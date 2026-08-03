@@ -232,6 +232,16 @@ Gotchas #14 and #15 below.
     — traces do not survive a container restart. Deliberate: traces are
     additive observability here, not the system of record (Postgres is, for
     feedback/query logs — see "Current state").
+18. **Grafana's Postgres data source needs the database name inside
+    `jsonData.database`, not just the top-level `database:` field** — a
+    provisioning YAML with only the top-level field connects fine (raw
+    queries via `/api/ds/query` succeed) but every actual dashboard panel
+    fails with "you do not currently have a default database configured for
+    this data source." Fixed by adding `database: birder` under `jsonData`
+    in `docker/grafana/provisioning/datasources/datasources.yaml`. Also:
+    datasource provisioning is only read at Grafana startup (unlike
+    dashboards, which reload periodically) — a change here needs
+    `docker compose up -d --force-recreate grafana`, not just a page reload.
 
 ## Commands
 

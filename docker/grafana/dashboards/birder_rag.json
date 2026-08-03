@@ -19,7 +19,21 @@
           "rawSql": "SELECT feedback, COUNT(*) AS count FROM query_log WHERE feedback IS NOT NULL GROUP BY feedback",
           "refId": "A"
         }
-      ]
+      ],
+      "options": {
+        "reduceOptions": {
+          "values": true,
+          "calcs": [],
+          "fields": "/^count$/"
+        },
+        "pieType": "pie",
+        "displayLabels": ["name", "value"],
+        "legend": {
+          "displayMode": "list",
+          "placement": "right",
+          "values": ["value", "percent"]
+        }
+      }
     },
     {
       "id": 2,
@@ -31,7 +45,7 @@
         {
           "datasource": { "type": "postgres", "uid": "pg-birder" },
           "format": "time_series",
-          "rawSql": "SELECT $__timeGroup(created_at, '1h') AS time, COUNT(*) AS queries FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
+          "rawSql": "SELECT $__timeGroup(created_at, '15m') AS time, COUNT(*) AS queries FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
           "refId": "A"
         }
       ]
@@ -61,7 +75,7 @@
         {
           "datasource": { "type": "postgres", "uid": "pg-birder" },
           "format": "time_series",
-          "rawSql": "SELECT $__timeGroup(created_at, '1h') AS time, AVG(cost_usd) AS avg_cost_usd FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
+          "rawSql": "SELECT $__timeGroup(created_at, '1m') AS time, AVG(cost_usd) AS avg_cost_usd FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
           "refId": "A"
         }
       ]
