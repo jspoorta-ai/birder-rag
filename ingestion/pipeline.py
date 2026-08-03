@@ -24,6 +24,7 @@ import json
 import sys
 import time
 from pathlib import Path
+from typing import Callable
 
 import dlt
 import pandas as pd
@@ -33,8 +34,14 @@ from ingestion.models import Chunk, SpeciesTraits
 
 DLT_DUCKDB_PATH = ".dlt_pipeline/birder_rag.duckdb"
 
+CHUNKS_OUTPUT_PATH = Path("data/birds_chunks.json")
+TRAITS_OUTPUT_PATH = Path("data/species_traits.json")
+REPORT_OUTPUT_PATH = Path("data/ingest_report.txt")
+BIRDBASE_PATH = Path("data/raw/birdbase.xlsx")
+AVONET_PATH = Path("data/raw/avonet.xlsx")
 
-def _wikipedia_chunks(session, species_list: list[dict], sleep_s: float) -> tuple[list[Chunk], list[str]]:
+
+def wikipedia_chunks(session, species_list: list[dict], sleep_s: float) -> tuple[list[Chunk], list[str]]:
     chunks: list[Chunk] = []
     failures: list[str] = []
 
@@ -59,23 +66,24 @@ def _wikipedia_chunks(session, species_list: list[dict], sleep_s: float) -> tupl
     return chunks, failures
 
 
-def _load_birdbase(path: Path) -> pd.DataFrame:
+def load_traits_source(
+    path: Path,
+    label: str,
+    sheet: str,
+    header: int,
+    loader: Callable[[pd.DataFrame], pd.DataFrame],
+    empty_factory: Callable[[], pd.DataFrame],
+) -> pd.DataFrame:
+    """Read one BIRDBASE/AVONET-shaped xlsx source, or fall back to an empty
+    frame (fields null) if the file hasn't been downloaded locally."""
     if not path.exists():
-        print(f"  BIRDBASE file not found at {path} - skipping (fields will be null).")
-        return traits.empty_birdbase_df()
-    raw = pd.read_excel(path, sheet_name=traits.BIRDBASE_SHEET, header=traits.BIRDBASE_HEADER_ROW)
-    return traits.load_birdbase(raw)
+        print(f"  {label} file not found at {path} - skipping (fields will be null).")
+        return empty_factory()
+    raw = pd.read_excel(path, sheet_name=sheet, header=header)
+    return loader(raw)
 
 
-def _load_avonet(path: Path) -> pd.DataFrame:
-    if not path.exists():
-        print(f"  AVONET file not found at {path} - skipping (fields will be null).")
-        return traits.empty_avonet_df()
-    raw = pd.read_excel(path, sheet_name=traits.AVONET_SHEET)
-    return traits.load_avonet(raw)
-
-
-def _run_dlt_load(
+def run_dlt_load(
     chunks: list[Chunk],
     species_traits: list[SpeciesTraits],
     ioc_df: pd.DataFrame,
@@ -157,17 +165,17 @@ def export_outputs(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Ingest Dutch bird species data via dlt.")
     parser.add_argument("--limit", type=int, default=120, help="Max number of species to ingest.")
-    parser.add_argument("--output", type=Path, default=Path("data/birds_chunks.json"))
-    parser.add_argument("--traits-output", type=Path, default=Path("data/species_traits.json"))
-    parser.add_argument("--report-output", type=Path, default=Path("data/ingest_report.txt"))
+    parser.add_argument("--output", type=Path, default=CHUNKS_OUTPUT_PATH)
+    parser.add_argument("--traits-output", type=Path, default=TRAITS_OUTPUT_PATH)
+    parser.add_argument("--report-output", type=Path, default=REPORT_OUTPUT_PATH)
     parser.add_argument(
         "--include-accidentals",
         action="store_true",
         help="Include vagrant species marked (A). Off by default: they bloat the corpus.",
     )
     parser.add_argument("--sleep", type=float, default=0.2, help="Delay between Wikipedia API calls, seconds.")
-    parser.add_argument("--birdbase-path", type=Path, default=Path("data/raw/birdbase.xlsx"))
-    parser.add_argument("--avonet-path", type=Path, default=Path("data/raw/avonet.xlsx"))
+    parser.add_argument("--birdbase-path", type=Path, default=BIRDBASE_PATH)
+    parser.add_argument("--avonet-path", type=Path, default=AVONET_PATH)
     args = parser.parse_args()
 
     session = wikipedia.make_session()
@@ -183,22 +191,36 @@ def main() -> int:
     selected = species_list[: args.limit]
     print(f"  ingesting {len(selected)}")
 
-    chunks, failures = _wikipedia_chunks(session, selected, args.sleep)
+    chunks, failures = wikipedia_chunks(session, selected, args.sleep)
 
     print("Fetching IOC Multilingual name crosswalk ...")
     ioc_df = traits.load_ioc_multilingual()
 
     print(f"Loading BIRDBASE traits from {args.birdbase_path} ...")
-    birdbase_df = _load_birdbase(args.birdbase_path)
+    birdbase_df = load_traits_source(
+        args.birdbase_path,
+        "BIRDBASE",
+        traits.BIRDBASE_SHEET,
+        traits.BIRDBASE_HEADER_ROW,
+        traits.load_birdbase,
+        traits.empty_birdbase_df,
+    )
 
     print(f"Loading AVONET traits from {args.avonet_path} ...")
-    avonet_df = _load_avonet(args.avonet_path)
+    avonet_df = load_traits_source(
+        args.avonet_path,
+        "AVONET",
+        traits.AVONET_SHEET,
+        0,
+        traits.load_avonet,
+        traits.empty_avonet_df,
+    )
 
     print("Joining species traits ...")
     species_traits, report = traits.merge_species_traits(selected, ioc_df, birdbase_df, avonet_df)
 
     print("Loading into dlt duckdb dataset ...")
-    _run_dlt_load(chunks, species_traits, ioc_df, birdbase_df, avonet_df)
+    run_dlt_load(chunks, species_traits, ioc_df, birdbase_df, avonet_df)
 
     export_outputs(
         chunks,
