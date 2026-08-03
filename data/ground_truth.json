@@ -1,0 +1,4202 @@
+[
+  {
+    "question": "What time of year do these geese typically breed?",
+    "doc_id": "snow-goose--migration--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large flock of geese flying high in the sky during spring; could they be the snow geese?",
+    "doc_id": "snow-goose--migration--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How far do snow geese migrate to reach their breeding grounds?",
+    "doc_id": "snow-goose--migration--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these geese prefer during the summer?",
+    "doc_id": "bar-headed-goose--ecology--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the main threats to the bar-headed goose in the wild?",
+    "doc_id": "bar-headed-goose--ecology--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How far do bar-headed geese migrate and from which regions do they come?",
+    "doc_id": "bar-headed-goose--ecology--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitats do large flocks of birds visit during migration?",
+    "doc_id": "snow-goose--ecology--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which species of geese are often seen feeding together, and which one do they avoid?",
+    "doc_id": "snow-goose--ecology--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the population status of snow geese changed over the years, particularly in North America?",
+    "doc_id": "snow-goose--ecology--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What altitude have bar-headed geese been observed flying at during their migrations?",
+    "doc_id": "bar-headed-goose--ecology--2",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do bar-headed geese typically spend the winter, and what do they eat?",
+    "doc_id": "bar-headed-goose--ecology--2",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the nesting behavior of bar-headed geese, particularly regarding brood parasitism?",
+    "doc_id": "bar-headed-goose--ecology--2",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird is known for flying at extremely high altitudes, possibly over the Himalayas?",
+    "doc_id": "bar-headed-goose--ecology--1",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I witnessed some geese migrating at high elevations; is there a specific species known for this behavior?",
+    "doc_id": "bar-headed-goose--ecology--1",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there studies that track the migration patterns of bar-headed geese and their altitude preferences during flight?",
+    "doc_id": "bar-headed-goose--ecology--1",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of goose has a pale grey body and distinctive black bars on its head?",
+    "doc_id": "bar-headed-goose--description--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose that was much lighter in color compared to other grey geese; what species could it be?",
+    "doc_id": "bar-headed-goose--description--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the size and weight range of the bar-headed goose?",
+    "doc_id": "bar-headed-goose--description--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size differences exist between the two subspecies of snow geese?",
+    "doc_id": "snow-goose--description--2",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large white bird with a wingspan of around 1.5 meters; could it be a snow goose?",
+    "doc_id": "snow-goose--description--2",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the geographic ranges of the lesser and greater snow goose?",
+    "doc_id": "snow-goose--description--2",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What nesting behaviors do the female snow geese exhibit?",
+    "doc_id": "snow-goose--breeding--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does the incubation period last for the eggs of this species?",
+    "doc_id": "snow-goose--breeding--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the characteristics of the nest built by snow geese?",
+    "doc_id": "snow-goose--breeding--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird breeds in large colonies near mountain lakes in Central Asia and migrates over the Himalayas?",
+    "doc_id": "bar-headed-goose--summary--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs does the bar-headed goose typically lay in its nest?",
+    "doc_id": "bar-headed-goose--summary--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can the bar-headed goose be found during the winter months?",
+    "doc_id": "bar-headed-goose--summary--0",
+    "species": "Bar-headed goose",
+    "scientific_name": "Anser indicus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large white geese can be seen migrating in high numbers from wintering areas to tundra regions?",
+    "doc_id": "snow-goose--migration--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed some geese with strong bills digging in marsh grasses; what species are they likely to be?",
+    "doc_id": "snow-goose--migration--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the migration patterns of the lesser snow goose?",
+    "doc_id": "snow-goose--migration--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does a large goose with mottled grey and white plumage look like?",
+    "doc_id": "graylag-goose--summary--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the migratory habits of the greylag goose?",
+    "doc_id": "graylag-goose--summary--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are some characteristics that distinguish the graylag goose from other waterfowl?",
+    "doc_id": "graylag-goose--summary--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the different color variations observed in the goose with predominantly white plumage?",
+    "doc_id": "snow-goose--summary--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do snow geese typically breed and spend their winters?",
+    "doc_id": "snow-goose--summary--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the snow goose classified under the genus Chen or another genus?",
+    "doc_id": "snow-goose--summary--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What challenges do snow geese face during the nesting period?",
+    "doc_id": "snow-goose--ecology--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any specific predators that threaten snow goose eggs and chicks?",
+    "doc_id": "snow-goose--ecology--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do snowy owls provide a protective benefit to snow geese during nesting?",
+    "doc_id": "snow-goose--ecology--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the different color variations of the geese that I observed, and how can I tell them apart?",
+    "doc_id": "snow-goose--description--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with a white body and black wing tips; could that be a snow goose?",
+    "doc_id": "snow-goose--description--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the characteristics of the immature blue phase of the snow goose?",
+    "doc_id": "snow-goose--description--0",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What color variations can be seen in this goose species, and how do they interbreed?",
+    "doc_id": "snow-goose--description--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I heard some very vocal birds while birdwatching; could they be a type of goose, and if so, which one?",
+    "doc_id": "snow-goose--description--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What factors influence the mate selection among young geese of this species?",
+    "doc_id": "snow-goose--description--1",
+    "species": "Snow goose",
+    "scientific_name": "Anser caerulescens",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these geese prefer for nesting?",
+    "doc_id": "graylag-goose--summary--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do graylag geese typically mate for life?",
+    "doc_id": "graylag-goose--summary--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the general behavior of graylag geese during the winter months?",
+    "doc_id": "graylag-goose--summary--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the main habitats where I might see large groups of these waterfowl in the Netherlands?",
+    "doc_id": "graylag-goose--distribution-and-habitat--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Could the recent warmer winters affect the breeding habits of the graylag goose in our area?",
+    "doc_id": "graylag-goose--distribution-and-habitat--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where are graylag geese most likely to be found during their breeding season?",
+    "doc_id": "graylag-goose--distribution-and-habitat--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of goose is commonly found in the Netherlands and other parts of Europe?",
+    "doc_id": "graylag-goose--distribution-and-habitat--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large goose that seems to be common here; do they typically migrate in the winter?",
+    "doc_id": "graylag-goose--distribution-and-habitat--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the breeding locations of the Graylag goose in Europe?",
+    "doc_id": "graylag-goose--distribution-and-habitat--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the size range of the bird that has a bulky body and a long neck, with a length between 74 to 91 centimeters?",
+    "doc_id": "graylag-goose--description--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the physical characteristics of the graylag goose, particularly its bill and legs?",
+    "doc_id": "graylag-goose--description--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the graylag goose generally larger than its domestic relatives, and what distinctive features does it have?",
+    "doc_id": "graylag-goose--description--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird has a noticeable pattern of folds in its neck feathers?",
+    "doc_id": "graylag-goose--description--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose that made a loud cackling sound; could it be the Graylag goose?",
+    "doc_id": "graylag-goose--description--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the call of a flock of geese sound like?",
+    "doc_id": "graylag-goose--description--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitats do these geese prefer during their breeding season?",
+    "doc_id": "graylag-goose--distribution-and-habitat--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed some large birds with a grayish-brown color near a lake surrounded by reeds. What species could they be?",
+    "doc_id": "graylag-goose--distribution-and-habitat--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can I observe these geese during the winter months in the Netherlands?",
+    "doc_id": "graylag-goose--distribution-and-habitat--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What behavior do immature geese exhibit before they molt, and why do they choose safe locations?",
+    "doc_id": "graylag-goose--behaviour--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do graylag geese organize themselves to protect their young from predators?",
+    "doc_id": "graylag-goose--behaviour--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the significance of the gander's 'triumph call' after driving off a predator?",
+    "doc_id": "graylag-goose--behaviour--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of nesting materials do these geese use to build their nests?",
+    "doc_id": "graylag-goose--behaviour--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs do these geese typically lay, and what do the eggs look like?",
+    "doc_id": "graylag-goose--behaviour--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the parental care provided to the chicks after they hatch?",
+    "doc_id": "graylag-goose--behaviour--2",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose has recently increased in population and is causing issues for farmers in various regions?",
+    "doc_id": "graylag-goose--distribution-and-habitat--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large goose with a grayish body and a distinctive honk; could it be the greylag goose?",
+    "doc_id": "graylag-goose--distribution-and-habitat--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the population of greylag geese changed in Norway over the past few decades?",
+    "doc_id": "graylag-goose--distribution-and-habitat--3",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the plumage of the goose look like, particularly in terms of color and markings?",
+    "doc_id": "graylag-goose--description--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large goose with a darker head and paler belly; could that be the Graylag goose?",
+    "doc_id": "graylag-goose--description--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the differences between juvenile and adult Graylag geese?",
+    "doc_id": "graylag-goose--description--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of vegetation do the geese primarily feed on in pastures?",
+    "doc_id": "graylag-goose--behaviour--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some geese eating in a field; what kinds of crops might they be consuming?",
+    "doc_id": "graylag-goose--behaviour--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the feeding habits of the Graylag goose during the winter months?",
+    "doc_id": "graylag-goose--behaviour--0",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of markings do adult birds of this goose species have on their breast?",
+    "doc_id": "greater-white-fronted-goose--summary--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the greater white-fronted goose migratory, and where does it breed?",
+    "doc_id": "greater-white-fronted-goose--summary--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the significance of the white patch near the bill of this goose?",
+    "doc_id": "greater-white-fronted-goose--summary--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of vocalization do these geese make when they communicate with each other?",
+    "doc_id": "graylag-goose--behaviour--4",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do young graylag geese learn about their migration routes?",
+    "doc_id": "graylag-goose--behaviour--4",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do graylag geese typically migrate for the winter?",
+    "doc_id": "graylag-goose--behaviour--4",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size range do the greater white-fronted geese typically fall within?",
+    "doc_id": "greater-white-fronted-goose--description--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with bright orange legs and a greyish brown body; could it be a greater white-fronted goose?",
+    "doc_id": "greater-white-fronted-goose--description--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the distinctive sound made by greater white-fronted geese that I might hear during migration?",
+    "doc_id": "greater-white-fronted-goose--description--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose breeds in the Arctic regions of Canada and Alaska?",
+    "doc_id": "greater-white-fronted-goose--distribution--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large group of geese migrating south in the fall; could they be the greater white-fronted geese?",
+    "doc_id": "greater-white-fronted-goose--distribution--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there different subspecies of white-fronted geese in North America, and where do they winter?",
+    "doc_id": "greater-white-fronted-goose--distribution--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose has a significant presence in the British Isles during winter?",
+    "doc_id": "greater-white-fronted-goose--distribution--1",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed a large group of geese on a farm in the UK; could they be from a specific subspecies that overwinters there?",
+    "doc_id": "greater-white-fronted-goose--distribution--1",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any conservation agreements that include the greater white-fronted goose?",
+    "doc_id": "greater-white-fronted-goose--distribution--1",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of food do these geese forage for in agricultural areas?",
+    "doc_id": "graylag-goose--behaviour--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do Graylag geese typically form long-term partnerships, and how often do they change mates?",
+    "doc_id": "graylag-goose--behaviour--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there instances of same-sex pair bonding in geese, and how do these pairs behave within the flock?",
+    "doc_id": "graylag-goose--behaviour--1",
+    "species": "Graylag goose",
+    "scientific_name": "Anser anser",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the habitat of the goose that is closely related to the greater white-fronted goose?",
+    "doc_id": "lesser-white-fronted-goose--summary--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How common is the lesser white-fronted goose as a breeder in Europe?",
+    "doc_id": "lesser-white-fronted-goose--summary--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What attempts have been made to increase the population of the lesser white-fronted goose in Fennoscandia?",
+    "doc_id": "lesser-white-fronted-goose--summary--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitat does the goose that breeds in northern Europe and Asia prefer?",
+    "doc_id": "taiga-bean-goose--summary--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the taiga bean goose considered a separate species from the tundra bean goose?",
+    "doc_id": "taiga-bean-goose--summary--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long ago did the taiga and tundra bean goose diverge from each other?",
+    "doc_id": "taiga-bean-goose--summary--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose is commonly found in small groups during winter among grey goose species?",
+    "doc_id": "tundra-bean-goose--distribution--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where are some of the regular localities where this goose can be observed?",
+    "doc_id": "tundra-bean-goose--distribution--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Does the tundra bean-goose have specific wintering sites or does it move around?",
+    "doc_id": "tundra-bean-goose--distribution--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of the goose with a black and orange bill and bright orange legs?",
+    "doc_id": "taiga-bean-goose--description--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the taiga bean-goose compare in size to other similar species like the pink-footed goose?",
+    "doc_id": "taiga-bean-goose--description--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of sound does the taiga bean-goose make when it calls?",
+    "doc_id": "taiga-bean-goose--description--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What conservation efforts are being made for the lesser white-fronted goose?",
+    "doc_id": "lesser-white-fronted-goose--conservation--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a specific agreement that protects migratory waterbirds like the lesser white-fronted goose?",
+    "doc_id": "lesser-white-fronted-goose--conservation--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What makes the bird I saw, which has a distinctive white front, an endangered species?",
+    "doc_id": "lesser-white-fronted-goose--conservation--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of the goose with a white face and black belly bars that I saw?",
+    "doc_id": "lesser-white-fronted-goose--description--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell a lesser white-fronted goose apart from a greylag goose?",
+    "doc_id": "lesser-white-fronted-goose--description--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size range should I expect for the lesser white-fronted goose in the Netherlands?",
+    "doc_id": "lesser-white-fronted-goose--description--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What factors influence the breeding success of geese in the Arctic?",
+    "doc_id": "greater-white-fronted-goose--breeding--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some geese with white to tan colored eggs, how long do they typically incubate them?",
+    "doc_id": "greater-white-fronted-goose--breeding--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical clutch size for greater white-fronted geese?",
+    "doc_id": "greater-white-fronted-goose--breeding--0",
+    "species": "Greater white-fronted goose",
+    "scientific_name": "Anser albifrons",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the main migration routes for the taiga bean-goose in Europe?",
+    "doc_id": "taiga-bean-goose--conservation--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the taiga bean-goose a common winter visitor in the Netherlands?",
+    "doc_id": "taiga-bean-goose--conservation--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can I find regular wintering flocks of taiga bean-goose in the UK?",
+    "doc_id": "taiga-bean-goose--conservation--0",
+    "species": "Taiga bean-goose",
+    "scientific_name": "Anser fabalis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does the bird that breeds in northern Siberia prefer?",
+    "doc_id": "tundra-bean-goose--summary--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the tundra bean-goose considered a separate species from the taiga bean-goose by all ornithological authorities?",
+    "doc_id": "tundra-bean-goose--summary--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where does the tundra bean-goose migrate to during the winter months?",
+    "doc_id": "tundra-bean-goose--summary--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of goose is known for being a rare winter visitor to Great Britain and India?",
+    "doc_id": "lesser-white-fronted-goose--distribution-and-habitat--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with a distinctive white front; what species could it be?",
+    "doc_id": "lesser-white-fronted-goose--distribution-and-habitat--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are lesser white-fronted geese commonly found in the wild or are they often kept in captivity?",
+    "doc_id": "lesser-white-fronted-goose--distribution-and-habitat--0",
+    "species": "Lesser white-fronted goose",
+    "scientific_name": "Anser erythropus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of goose is known for its pink feet and migrates to northwest Europe during winter?",
+    "doc_id": "pink-footed-goose--summary--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with a short bill and pink feet; what species could that be?",
+    "doc_id": "pink-footed-goose--summary--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where does the pink-footed goose typically breed?",
+    "doc_id": "pink-footed-goose--summary--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of goose has a pink bill and pink feet, but a body that is mid-grey-brown?",
+    "doc_id": "pink-footed-goose--description--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe a medium-sized goose that has a wingspan of up to 170 cm?",
+    "doc_id": "pink-footed-goose--description--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a goose species that resembles the tundra bean goose but has a pink bill instead of orange?",
+    "doc_id": "pink-footed-goose--description--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitat does the small goose that breeds on high-Arctic tundra prefer in winter?",
+    "doc_id": "brant-goose--summary--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me more about the brent goose and its subspecies?",
+    "doc_id": "brant-goose--summary--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Why is the Brent oilfield named after a specific type of goose?",
+    "doc_id": "brant-goose--summary--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size range can I expect for a goose that I might see in the wetlands of the Netherlands?",
+    "doc_id": "tundra-bean-goose--description--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed a goose with a unique bill pattern; is there a species that has a black bill with an orange band?",
+    "doc_id": "tundra-bean-goose--description--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about a goose species that has bright orange legs and feet?",
+    "doc_id": "tundra-bean-goose--description--0",
+    "species": "Tundra bean-goose",
+    "scientific_name": "Anser serrirostris",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What small goose has a very short tail and a stubby bill?",
+    "doc_id": "brant-goose--description--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with a dark grey-brown body and a black head; what might it be?",
+    "doc_id": "brant-goose--description--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many brant geese are estimated to be in the population, and where do they breed?",
+    "doc_id": "brant-goose--description--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitat do these geese prefer for nesting, and why?",
+    "doc_id": "pink-footed-goose--ecology--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for the eggs of this species to hatch?",
+    "doc_id": "pink-footed-goose--ecology--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the primary diet of the pink-footed goose during the winter months?",
+    "doc_id": "pink-footed-goose--ecology--0",
+    "species": "Pink-footed goose",
+    "scientific_name": "Anser brachyrhynchus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the bird I saw look like, especially in terms of its color and markings?",
+    "doc_id": "brant-goose--description--1",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the Brant and where it is commonly found?",
+    "doc_id": "brant-goose--description--1",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a specific time of year when I might see the pale-bellied form of the Brant in the Netherlands?",
+    "doc_id": "brant-goose--description--1",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the conservation status of the bird that migrates between Africa and Eurasia?",
+    "doc_id": "brant-goose--conservation-status--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I spotted a small waterbird in the wetlands; is it considered at risk of extinction?",
+    "doc_id": "brant-goose--conservation-status--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me if Branta bernicla is a threatened species?",
+    "doc_id": "brant-goose--conservation-status--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose has extensive black in its plumage and is part of the Branta genus?",
+    "doc_id": "barnacle-goose--summary--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose that looked similar to a brant but seemed different; what could it be?",
+    "doc_id": "barnacle-goose--summary--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which goose species is genetically closest to the barnacle goose?",
+    "doc_id": "barnacle-goose--summary--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of plants do certain geese primarily eat during the non-breeding season?",
+    "doc_id": "brant-goose--diet--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there specific food sources that brant geese rely on when they are breeding?",
+    "doc_id": "brant-goose--diet--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of diet can I expect from a goose that is mostly found in salt marshes?",
+    "doc_id": "brant-goose--diet--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the color characteristics of the bird that has been proposed as the 'grey-bellied brant'?",
+    "doc_id": "brant-goose--description--3",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the Brant bird a single subspecies or does it include different forms?",
+    "doc_id": "brant-goose--description--3",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the habitat of the population of birds that breed in central Arctic Canada and winter on Puget Sound?",
+    "doc_id": "brant-goose--description--3",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What color are the eggs laid by the geese that nest near water and grassy areas?",
+    "doc_id": "brant-goose--breeding--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for brant eggs to hatch and what can the young do shortly after hatching?",
+    "doc_id": "brant-goose--breeding--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do brant geese mate for life, and how do they behave towards other geese during the breeding season?",
+    "doc_id": "brant-goose--breeding--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of a medium-sized goose with a black head and white face?",
+    "doc_id": "barnacle-goose--description--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between barnacle geese and cackling geese?",
+    "doc_id": "barnacle-goose--description--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a rare color variation of the barnacle goose, and if so, what does it look like?",
+    "doc_id": "barnacle-goose--description--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of plants do these geese prefer to eat when they are found in coastal areas?",
+    "doc_id": "brant-goose--habitat--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe how these geese have adapted their feeding habits over time?",
+    "doc_id": "brant-goose--habitat--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical nesting site like for this species during the breeding season?",
+    "doc_id": "brant-goose--habitat--0",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large goose has a black head and neck with white cheeks and a brown body?",
+    "doc_id": "canada-goose--summary--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I've seen a goose that seems to thrive in urban areas and is often considered a pest; what species could it be?",
+    "doc_id": "canada-goose--summary--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Canada geese common in the Netherlands during migration, and what habitats do they prefer?",
+    "doc_id": "canada-goose--summary--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are some distinguishing features of the larger geese I observed that might help identify them?",
+    "doc_id": "canada-goose--description--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you explain the differences between Canada geese and cackling geese, especially in terms of size and appearance?",
+    "doc_id": "canada-goose--description--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with brown plumage and a white neck; could it be a Canada goose or possibly another species?",
+    "doc_id": "canada-goose--description--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the current status of the barnacle goose population in the Netherlands?",
+    "doc_id": "barnacle-goose--conservation--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a group of geese with distinctive markings and a black head; could they be barnacle geese?",
+    "doc_id": "barnacle-goose--conservation--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the avian influenza outbreak affected the barnacle goose population in recent years?",
+    "doc_id": "barnacle-goose--conservation--0",
+    "species": "Barnacle goose",
+    "scientific_name": "Branta leucopsis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the color characteristics of the black form of the Brant goose?",
+    "doc_id": "brant-goose--description--2",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do Brant geese typically breed and winter?",
+    "doc_id": "brant-goose--description--2",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a distinct subspecies of the Brant goose found in Asia?",
+    "doc_id": "brant-goose--description--2",
+    "species": "Brant",
+    "scientific_name": "Branta bernicla",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size range can I expect for geese that are commonly found in the area?",
+    "doc_id": "canada-goose--description--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a notable difference in weight between the largest and smallest subspecies of Canada geese?",
+    "doc_id": "canada-goose--description--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the physical characteristics that distinguish Canada geese from other goose species?",
+    "doc_id": "canada-goose--description--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the size differences between male and female Canada geese?",
+    "doc_id": "canada-goose--description--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a large goose with a wingspan of over 2 meters; could it be a Canada goose?",
+    "doc_id": "canada-goose--description--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What vocalizations do Canada geese use, and how do they differ between males and females?",
+    "doc_id": "canada-goose--description--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of goose has a distinctive black head and neck with a white marking under its chin?",
+    "doc_id": "canada-goose--description--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose with a brownish body and a unique neck pattern; could it be a leucistic variety of Canada goose?",
+    "doc_id": "canada-goose--description--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any other species that resemble the Canada goose, particularly in terms of head and neck coloration?",
+    "doc_id": "canada-goose--description--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of large waterfowl do you often see in urban areas year-round?",
+    "doc_id": "canada-goose--distribution-and-habitat--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there populations of Canada geese that do not migrate?",
+    "doc_id": "canada-goose--distribution-and-habitat--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where might you find Canada geese living permanently in the United States?",
+    "doc_id": "canada-goose--distribution-and-habitat--3",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of geese have been observed in urban areas of Ohio, especially near water bodies?",
+    "doc_id": "canada-goose--distribution-and-habitat--4",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Canada geese considered a native species in Ohio, and how has their population changed over the years?",
+    "doc_id": "canada-goose--distribution-and-habitat--4",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What measures are recommended for dealing with the increasing number of Canada geese that may become a nuisance?",
+    "doc_id": "canada-goose--distribution-and-habitat--4",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of habitats do the birds that breed in Canada and the northern U.S. prefer?",
+    "doc_id": "canada-goose--distribution-and-habitat--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large group of geese near a lake that looked quite similar to those I’ve seen in North America; could they be Canada geese?",
+    "doc_id": "canada-goose--distribution-and-habitat--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Canada geese found in the Netherlands during any specific season?",
+    "doc_id": "canada-goose--distribution-and-habitat--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitat do Canada geese prefer for nesting?",
+    "doc_id": "canada-goose--reproduction--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does the incubation period last for Canada goose eggs?",
+    "doc_id": "canada-goose--reproduction--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a pair of geese together; do they mate for life?",
+    "doc_id": "canada-goose--reproduction--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of formation do Canada geese typically fly in during migration?",
+    "doc_id": "canada-goose--behavior--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large group of geese making loud calls overhead. Could they be Canada geese?",
+    "doc_id": "canada-goose--behavior--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What behaviors do male Canada geese exhibit during the breeding season?",
+    "doc_id": "canada-goose--behavior--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of vegetation do I often see being eaten by that large bird with a long neck and black head in the park?",
+    "doc_id": "canada-goose--diet--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Canada geese known to eat anything other than plants?",
+    "doc_id": "canada-goose--diet--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do Canada geese typically forage for food in water?",
+    "doc_id": "canada-goose--diet--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What factors have contributed to the increase in Canada goose populations in urban areas?",
+    "doc_id": "canada-goose--distribution-and-habitat--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I've seen large birds with a distinctive black head and white cheek patches near a park—could they be Canada geese?",
+    "doc_id": "canada-goose--distribution-and-habitat--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How have human-made environments affected the behavior and distribution of Canada geese?",
+    "doc_id": "canada-goose--distribution-and-habitat--2",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What behaviors do Canada geese exhibit to protect their young from potential threats?",
+    "doc_id": "canada-goose--reproduction--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How quickly can goslings move and find food after hatching?",
+    "doc_id": "canada-goose--reproduction--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "At what age do Canada goose goslings typically begin to fledge?",
+    "doc_id": "canada-goose--reproduction--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird was first identified wintering in Rochester, Minnesota, in the 1960s?",
+    "doc_id": "canada-goose--distribution-and-habitat--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the efforts made in North Dakota to restore a specific species of goose?",
+    "doc_id": "canada-goose--distribution-and-habitat--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What was the outcome of the Canada goose restoration program by the end of 1981 in North Dakota?",
+    "doc_id": "canada-goose--distribution-and-habitat--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical time frame for the migration of Canada geese in the autumn?",
+    "doc_id": "canada-goose--migration--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Why do some geese spend more time at resting areas than others during migration?",
+    "doc_id": "canada-goose--migration--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do Canada geese typically arrange themselves when flying during migration?",
+    "doc_id": "canada-goose--migration--0",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What can you tell me about the migration patterns of Canada geese?",
+    "doc_id": "canada-goose--migration--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed some birds flying in a V formation; is that a common behavior among certain species?",
+    "doc_id": "canada-goose--migration--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do Canada geese adjust their physiology for long migration flights?",
+    "doc_id": "canada-goose--migration--1",
+    "species": "Canada goose",
+    "scientific_name": "Branta canadensis",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large white waterfowl has a distinctive orange beak with a black border and a prominent knob on its head?",
+    "doc_id": "mute-swan--summary--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which species of swan is known for being less vocal compared to others?",
+    "doc_id": "mute-swan--summary--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long do mute swans typically grow, and where are they commonly found?",
+    "doc_id": "mute-swan--summary--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird has a bright orange beak with black around the nostrils and is mostly white in color?",
+    "doc_id": "mute-swan--description--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How much do male mute swans typically weigh compared to females?",
+    "doc_id": "mute-swan--description--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the maximum flight speed that mute swans can reach?",
+    "doc_id": "mute-swan--description--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of swan is known for being territorial and often seen in pairs on smaller lakes?",
+    "doc_id": "mute-swan--behaviour--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large group of swans at a lake; could they be non-mated juveniles? How do they typically gather?",
+    "doc_id": "mute-swan--behaviour--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are mute swans commonly found living near other bird species like ducks or gulls?",
+    "doc_id": "mute-swan--behaviour--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of environment do these birds prefer for nesting?",
+    "doc_id": "mute-swan--breeding--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long do the eggs take to hatch?",
+    "doc_id": "mute-swan--breeding--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the behavior of the young birds when they are on the water?",
+    "doc_id": "mute-swan--breeding--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What color are the young birds before they mature?",
+    "doc_id": "mute-swan--description--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How fast can a mute swan fly during takeoff?",
+    "doc_id": "mute-swan--description--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do all mature mute swans have the same coloration, and what can affect their appearance?",
+    "doc_id": "mute-swan--description--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size can a large white swan typically reach, and how does this compare to other swan species?",
+    "doc_id": "mute-swan--description--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a swan with a bright orange beak and white plumage; could it be a mute swan?",
+    "doc_id": "mute-swan--description--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are male mute swans larger than females, and what distinctive feature do they have on their bills?",
+    "doc_id": "mute-swan--description--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What sounds might I hear from a swan that is not as vocal as the whooper or tundra swans?",
+    "doc_id": "mute-swan--behaviour--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell if two swans are a bonded pair or just dating based on their movements?",
+    "doc_id": "mute-swan--behaviour--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What unique sound is associated with mute swans when they are in flight?",
+    "doc_id": "mute-swan--behaviour--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of sounds do these swans make when they seem content?",
+    "doc_id": "mute-swan--behaviour--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large bird with a curved neck and raised wings; what does this posture indicate?",
+    "doc_id": "mute-swan--behaviour--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are mute swans known for any specific behaviors when they feel distressed?",
+    "doc_id": "mute-swan--behaviour--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of freshwater areas are preferred by certain large waterfowl in the Netherlands?",
+    "doc_id": "mute-swan--habitat--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large white bird near a lake; could it be a mute swan?",
+    "doc_id": "mute-swan--habitat--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do mute swans stay near water during the non-breeding season?",
+    "doc_id": "mute-swan--habitat--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird migrates in small groups and often travels with its young to wintering areas?",
+    "doc_id": "mute-swan--migration--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do mute swans from the Netherlands typically migrate, or do they stay in the same region during winter?",
+    "doc_id": "mute-swan--migration--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do mute swans from Mongolia and eastern Russia migrate to for the winter?",
+    "doc_id": "mute-swan--migration--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large waterfowl is known for its striking dark plumage and is often found on open waters?",
+    "doc_id": "black-swan--distribution-and-habitat--2",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the black swan's breeding cycle affect its ability to fly?",
+    "doc_id": "black-swan--distribution-and-habitat--2",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the estimated global population of black swans?",
+    "doc_id": "black-swan--distribution-and-habitat--2",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of behavior do some large waterfowl exhibit when they encounter a certain aggressive bird, especially regarding competition?",
+    "doc_id": "mute-swan--breeding--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a large bird that was very protective of its young and hissed loudly when approached. What species could this be?",
+    "doc_id": "mute-swan--breeding--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do mute swans defend their nests from intruders or threats in their territory?",
+    "doc_id": "mute-swan--breeding--1",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitats do I see this large black bird in, especially in wet areas or near lakes?",
+    "doc_id": "black-swan--distribution-and-habitat--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the black swan a migratory bird, and how does its movement relate to rainfall patterns?",
+    "doc_id": "black-swan--distribution-and-habitat--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What happens to black swans during their moulting period?",
+    "doc_id": "black-swan--distribution-and-habitat--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the conservation laws regarding the black swan in Australia?",
+    "doc_id": "black-swan--conservation--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the black swan considered a threatened species?",
+    "doc_id": "black-swan--conservation--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any legal protections for swans in New South Wales?",
+    "doc_id": "black-swan--conservation--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of environments do the birds I observed prefer for feeding and nesting?",
+    "doc_id": "black-swan--distribution-and-habitat--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the black swan commonly found in Australia, and if so, where specifically?",
+    "doc_id": "black-swan--distribution-and-habitat--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large black bird swimming in a wetland; could it be the black swan?",
+    "doc_id": "black-swan--distribution-and-habitat--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What behavior might a male swan exhibit if it feels its young are threatened by a small boat?",
+    "doc_id": "mute-swan--breeding--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for young swans to achieve their first flight after hatching?",
+    "doc_id": "mute-swan--breeding--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What impact does competition with Whooper Swans have on the reproductive success of Mute Swans?",
+    "doc_id": "mute-swan--breeding--2",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird has a long neck and makes whistling sounds while flying?",
+    "doc_id": "black-swan--description--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any unusual color variations in black swans?",
+    "doc_id": "black-swan--description--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I differentiate a black swan from a magpie goose in flight?",
+    "doc_id": "black-swan--description--1",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large, heavy swan species might I have seen, characterized by a predominantly yellow bill and an angular head shape?",
+    "doc_id": "whooper-swan--description--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the size and weight range of the whooper swan?",
+    "doc_id": "whooper-swan--description--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the whooper swan's bill pattern differ from that of Bewick's swan?",
+    "doc_id": "whooper-swan--description--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird has a long, curved neck and is predominantly black with white flight feathers?",
+    "doc_id": "black-swan--description--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the bill color and size differences between male and female black swans?",
+    "doc_id": "black-swan--description--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What sounds do black swans make while they are on the water or in flight?",
+    "doc_id": "black-swan--description--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of waterbird has a distinctive black plumage and a red bill?",
+    "doc_id": "black-swan--summary--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any large waterbirds that are known to form large groups and are monogamous?",
+    "doc_id": "black-swan--summary--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the black swan originally from Australia and how did it come to be in other countries?",
+    "doc_id": "black-swan--summary--0",
+    "species": "Black swan",
+    "scientific_name": "Cygnus atratus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of plants do these large birds typically eat in both water and on land?",
+    "doc_id": "mute-swan--diet--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me if there are specific agricultural crops that these swans are known to damage?",
+    "doc_id": "mute-swan--diet--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What other food sources, aside from plants, do these swans consume?",
+    "doc_id": "mute-swan--diet--0",
+    "species": "Mute swan",
+    "scientific_name": "Cygnus olor",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitats do these large waterfowl require for their survival and development?",
+    "doc_id": "whooper-swan--distribution-and-habitat--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I heard a bird with a deep honking call that sounded like a goose; could it be the Whooper swan?",
+    "doc_id": "whooper-swan--distribution-and-habitat--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How far can the Whooper swan migrate during its seasonal movements?",
+    "doc_id": "whooper-swan--distribution-and-habitat--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitats does the bird I saw prefer, especially regarding proximity to water?",
+    "doc_id": "egyptian-goose--distribution--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there a bird species that used to be found in southeastern Europe but is now scarce there?",
+    "doc_id": "egyptian-goose--distribution--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Could you tell me more about the Egyptian goose and its typical distribution ranges?",
+    "doc_id": "egyptian-goose--distribution--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird is known for being an ornamental species and is part of the Anatidae family?",
+    "doc_id": "egyptian-goose--summary--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a goose that is often depicted in ancient Egyptian art; what species could it be?",
+    "doc_id": "egyptian-goose--summary--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Egyptian geese native to Europe, or have they been introduced there?",
+    "doc_id": "egyptian-goose--summary--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird builds its nest near water and usually lays 2 to 7 eggs?",
+    "doc_id": "whooper-swan--breeding--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for the eggs of this swan species to hatch after being laid?",
+    "doc_id": "whooper-swan--breeding--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is notable about the growth of cygnets from this particular swan species?",
+    "doc_id": "whooper-swan--breeding--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size and weight can I expect from the bird that resembles a goose and is known for swimming well?",
+    "doc_id": "egyptian-goose--description--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a bird that had a mix of grey and brown plumage; could it be the Egyptian goose?",
+    "doc_id": "egyptian-goose--description--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are the male and female Egyptian geese different in appearance, or do they look the same?",
+    "doc_id": "egyptian-goose--description--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of aggressive behavior do these geese exhibit during their breeding season?",
+    "doc_id": "egyptian-goose--behaviour--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some geese attacking something in the air. Is it common for them to engage with aerial objects?",
+    "doc_id": "egyptian-goose--behaviour--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any natural predators that threaten Egyptian geese in their native habitat?",
+    "doc_id": "egyptian-goose--behaviour--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of vocalizations can be heard from the male and female Egyptian goose, and how do they differ?",
+    "doc_id": "egyptian-goose--description--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a bird that had a noisy quack and was very aggressive while with its young; could it be the female of a certain species?",
+    "doc_id": "egyptian-goose--description--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long can Egyptian geese live in the wild compared to those in captivity?",
+    "doc_id": "egyptian-goose--description--1",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the incubation period for the female bird that cares for its young until they fledge?",
+    "doc_id": "ruddy-shelduck--summary--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck that is known for its reddish-brown color and I believe it was in a family with both parents caring for the young. What bird could this be?",
+    "doc_id": "ruddy-shelduck--summary--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are ruddy shelducks considered endangered in Europe?",
+    "doc_id": "ruddy-shelduck--summary--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the bird with orange-brown plumage and a paler head typically inhabit?",
+    "doc_id": "ruddy-shelduck--summary--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the breeding habits of Tadorna ferruginea?",
+    "doc_id": "ruddy-shelduck--summary--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the size range of the ruddy shelduck?",
+    "doc_id": "ruddy-shelduck--summary--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of water bodies does this shelduck prefer during its non-breeding season?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the ruddy shelduck often found in forested areas?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "At what altitude can the ruddy shelduck be found in central Asia?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of waterbird can be found at high altitudes in central Asia?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are ruddy shelducks commonly seen in the Netherlands or are they more often escapes?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the population of ruddy shelducks changed in Switzerland over the past decade?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What bird has a distinctive black collar around its neck and an orange-brown body?",
+    "doc_id": "ruddy-shelduck--description--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe a bird that has iridescent green feathers on its wings and a dark grey leg color?",
+    "doc_id": "ruddy-shelduck--description--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the size range of the ruddy shelduck, and how does its plumage differ between males and females?",
+    "doc_id": "ruddy-shelduck--description--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of nesting sites do these geese prefer in parklands?",
+    "doc_id": "egyptian-goose--behaviour--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do both parents contribute to the care of their young after hatching?",
+    "doc_id": "egyptian-goose--behaviour--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the typical dietary habits of the Egyptian goose, and what do the goslings eat in their early weeks?",
+    "doc_id": "egyptian-goose--behaviour--0",
+    "species": "Egyptian goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird has a black collar and undergoes a partial moult between December and April?",
+    "doc_id": "ruddy-shelduck--description--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between the calls of male and female ruddy shelducks?",
+    "doc_id": "ruddy-shelduck--description--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are juveniles of the ruddy shelduck similar in appearance to adults, and if so, how do they differ?",
+    "doc_id": "ruddy-shelduck--description--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does the bird prefer during its breeding season?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I've seen a duck with a reddish-brown body and a white head; what species could it be?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can I find ruddy shelducks during the winter months?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What aggressive behaviors do these ducks exhibit towards intruders?",
+    "doc_id": "ruddy-shelduck--behaviour--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do these ducks mate and what does their courtship ritual involve?",
+    "doc_id": "ruddy-shelduck--behaviour--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do these ducks typically build their nests, and what materials do they use?",
+    "doc_id": "ruddy-shelduck--behaviour--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of feeding habits does the bird I observed have, especially regarding its diet and foraging behavior?",
+    "doc_id": "ruddy-shelduck--behaviour--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the bird I saw usually found alone, or does it prefer to be in groups?",
+    "doc_id": "ruddy-shelduck--behaviour--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Could you tell me more about the ruddy shelduck and its typical behavior or social structure?",
+    "doc_id": "ruddy-shelduck--behaviour--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck has seen a significant population increase in Moscow over the past few decades?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--3",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I noticed some ducks in city parks that don't migrate and seem to be descendants of escapees; what species could they be?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--3",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the population of ruddy shelducks in Switzerland changed from 2006 to 2016?",
+    "doc_id": "ruddy-shelduck--distribution-and-habitat--3",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of environment do these ducks prefer for nesting?",
+    "doc_id": "ruddy-shelduck--behaviour--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for the eggs of the ruddy shelduck to hatch?",
+    "doc_id": "ruddy-shelduck--behaviour--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What happens to the ruddy shelduck after the breeding season?",
+    "doc_id": "ruddy-shelduck--behaviour--2",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What large swan species can be found in the northern hemisphere, known for its distinct call?",
+    "doc_id": "whooper-swan--summary--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a big white swan during my birdwatching trip; could it be related to the trumpeter swan?",
+    "doc_id": "whooper-swan--summary--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the scientific name of the whooper swan?",
+    "doc_id": "whooper-swan--summary--0",
+    "species": "Whooper swan",
+    "scientific_name": "Cygnus cygnus",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of habitats do you commonly find this waterfowl species in?",
+    "doc_id": "common-shelduck--summary--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the common shelduck commonly seen in freshwater areas, or does it prefer saltwater environments?",
+    "doc_id": "common-shelduck--summary--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What regions do common shelducks migrate to during the winter months?",
+    "doc_id": "common-shelduck--summary--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird is small, has a short neck, and resembles a goose?",
+    "doc_id": "common-shelduck--description--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the appearance of the common shelduck?",
+    "doc_id": "common-shelduck--description--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any noticeable differences between male and female common shelducks?",
+    "doc_id": "common-shelduck--description--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird has plumage that resembles a lama's robes and is considered sacred by Buddhists?",
+    "doc_id": "ruddy-shelduck--status--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are ruddy shelducks currently facing population declines in Europe, and if so, what are the contributing factors?",
+    "doc_id": "ruddy-shelduck--status--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What recent recognition did the ruddy shelduck receive in Iran regarding its conservation efforts?",
+    "doc_id": "ruddy-shelduck--status--0",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these colorful ducks prefer, and are they commonly found in the Netherlands?",
+    "doc_id": "mandarin-duck--summary--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with vibrant colors and a distinctive appearance; could it be the mandarin duck?",
+    "doc_id": "mandarin-duck--summary--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me more about the mandarin duck and its native range?",
+    "doc_id": "mandarin-duck--summary--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does the bird commonly seen around the coastlines of Great Britain and Ireland prefer?",
+    "doc_id": "common-shelduck--distribution-and-habitat--1",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do common shelducks typically nest?",
+    "doc_id": "common-shelduck--distribution-and-habitat--1",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any migratory patterns observed in the common shelduck populations in Europe?",
+    "doc_id": "common-shelduck--distribution-and-habitat--1",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the conservation status of the ruddy shelduck in the Netherlands?",
+    "doc_id": "ruddy-shelduck--status--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a distinctive reddish color; could it be the ruddy shelduck?",
+    "doc_id": "ruddy-shelduck--status--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are the populations of ruddy shelducks in the Netherlands increasing or decreasing?",
+    "doc_id": "ruddy-shelduck--status--1",
+    "species": "Ruddy shelduck",
+    "scientific_name": "Tadorna ferruginea",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these birds prefer for breeding and feeding?",
+    "doc_id": "common-shelduck--behaviour--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do the parents care for their young, and what unique behavior do they exhibit to protect them?",
+    "doc_id": "common-shelduck--behaviour--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the maximum lifespan of this species, and at what age do they typically begin to breed?",
+    "doc_id": "common-shelduck--behaviour--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What characteristics can help me identify the male waterfowl with a purple breast and orange 'sail' feathers?",
+    "doc_id": "mandarin-duck--description--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between a male and female Mandarin duck based on their plumage?",
+    "doc_id": "mandarin-duck--description--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the Mandarin duck look like when it is in eclipse plumage?",
+    "doc_id": "mandarin-duck--description--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of habitats does the species known for its colorful plumage prefer?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the mandarin duck considered invasive in the UK, and why or why not?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any other bird species that the mandarin duck might compete with in its expanding range?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the current population status of Mandarin ducks in China?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a colorful duck with distinct markings; could it be a species that was once widespread in East Asia?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do Mandarin ducks migrate to during the winter months?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do you usually find near rivers and lakes where some ducks might be nesting?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--2",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the Mandarin duck considered invasive in some regions, and what impact might it have on local species?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--2",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can I find populations of Mandarin ducks in Europe, particularly in relation to their habitats?",
+    "doc_id": "mandarin-duck--distribution-and-habitat--2",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitats does the bird that has recently expanded its range prefer?",
+    "doc_id": "common-shelduck--distribution-and-habitat--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which bird species has been observed breeding further north than it did in the mid 20th century?",
+    "doc_id": "common-shelduck--distribution-and-habitat--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a waterfowl that seemed to thrive in both coastal and inland wetlands; could it be the common shelduck?",
+    "doc_id": "common-shelduck--distribution-and-habitat--0",
+    "species": "Common shelduck",
+    "scientific_name": "Tadorna tadorna",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of environment do these ducks prefer for hiding?",
+    "doc_id": "mandarin-duck--behaviour--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some ducks today that were very shy and stayed under the trees; what species might they be?",
+    "doc_id": "mandarin-duck--behaviour--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do mandarin ducks tend to be social or more solitary in their behavior?",
+    "doc_id": "mandarin-duck--behaviour--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kinds of food do these ducks eat throughout the year?",
+    "doc_id": "mandarin-duck--food-and-feeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a colorful duck that was feeding near the water; could it be a Mandarin duck?",
+    "doc_id": "mandarin-duck--food-and-feeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "When are Mandarin ducks most active in searching for food?",
+    "doc_id": "mandarin-duck--food-and-feeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of habitat do these ducks prefer for nesting?",
+    "doc_id": "mandarin-duck--breeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with colorful plumage nesting in a tree near a pond; could it be a mandarin duck?",
+    "doc_id": "mandarin-duck--breeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs do mandarin ducks typically lay in a single clutch?",
+    "doc_id": "mandarin-duck--breeding--0",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the male of the species with the brown head and a white crescent over its eye look like?",
+    "doc_id": "garganey--description--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I distinguish a female Garganey from a female common teal?",
+    "doc_id": "garganey--description--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical behavior of Garganeys when they feed in water?",
+    "doc_id": "garganey--description--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the key features to look for when trying to identify a male mandarin duck compared to a female?",
+    "doc_id": "mandarin-duck--description--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between mandarin ducklings and mallard ducklings?",
+    "doc_id": "mandarin-duck--description--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What color is the beak of a mandarin duck?",
+    "doc_id": "mandarin-duck--description--1",
+    "species": "Mandarin duck",
+    "scientific_name": "Aix galericulata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What small duck species migrates from Europe to Africa and Asia during winter?",
+    "doc_id": "garganey--summary--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck that took off from the water with a twisting flight; could it be a garganey?",
+    "doc_id": "garganey--summary--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where does the garganey typically breed?",
+    "doc_id": "garganey--summary--0",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of call does the male of this duck species make during mating season?",
+    "doc_id": "garganey--description--1",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there areas in the British Isles where this duck breeds, and if so, where?",
+    "doc_id": "garganey--description--1",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck that seemed quiet compared to others; is it common for female ducks to be less vocal?",
+    "doc_id": "garganey--description--1",
+    "species": "Garganey",
+    "scientific_name": "Spatula querquedula",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What duck species has a uniquely shaped bill that resembles a shovel?",
+    "doc_id": "northern-shoveler--description--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a green head and white breast; could it be a male Northern shoveler?",
+    "doc_id": "northern-shoveler--description--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are female Northern shovelers easily confused with female mallards due to their similar plumage?",
+    "doc_id": "northern-shoveler--description--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do the birds prefer if they are looking for invertebrates to eat?",
+    "doc_id": "northern-shoveler--behaviour--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do male shovelers behave during the breeding season regarding territory and courtship?",
+    "doc_id": "northern-shoveler--behaviour--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the dimensions of the eggs laid by the female Northern shoveler?",
+    "doc_id": "northern-shoveler--behaviour--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the key physical characteristics of the bird with bright orange-red legs that I saw?",
+    "doc_id": "northern-shoveler--description--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between a northern shoveler and an Australasian shoveler when they are in eclipse plumage?",
+    "doc_id": "northern-shoveler--description--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical weight range for a northern shoveler?",
+    "doc_id": "northern-shoveler--description--1",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck is commonly seen in the northern areas of Europe and known for its distinct bill shape?",
+    "doc_id": "northern-shoveler--summary--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I spotted a duck with a broad, spatula-like bill while birdwatching. What species could it be?",
+    "doc_id": "northern-shoveler--summary--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the northern shoveler a migratory bird, and where does it typically breed and winter?",
+    "doc_id": "northern-shoveler--summary--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What feeding technique do certain dabbling ducks use that involves swinging their bills side to side?",
+    "doc_id": "northern-shoveler--behaviour--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which duck species is known for having a wide, flat bill equipped with comb-like structures?",
+    "doc_id": "northern-shoveler--behaviour--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these ducks prefer due to their feeding habits?",
+    "doc_id": "northern-shoveler--behaviour--0",
+    "species": "Northern shoveler",
+    "scientific_name": "Spatula clypeata",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size and shape can I expect a duck to be if it has a wingspan of about 80 cm and weighs around 990 grams?",
+    "doc_id": "gadwall--description--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with light chestnut wings and a black rear end. Could you tell me what species it might be?",
+    "doc_id": "gadwall--description--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What distinguishing features set the female gadwall apart from the female mallard?",
+    "doc_id": "gadwall--description--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck is known for being strongly migratory and breeds in northern Europe?",
+    "doc_id": "gadwall--distribution--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a dabbling duck while birdwatching in the Netherlands; can it be a gadwall?",
+    "doc_id": "gadwall--distribution--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are gadwalls commonly found in Great Britain and Ireland during winter?",
+    "doc_id": "gadwall--distribution--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck is known for forming small flocks and is less social outside of the breeding season?",
+    "doc_id": "gadwall--behaviour--1",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the courtship behavior of the male duck that raises its head and points its bill towards a female?",
+    "doc_id": "gadwall--behaviour--1",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the call of the male Gadwall compare to that of the mallard during display?",
+    "doc_id": "gadwall--behaviour--1",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the conservation status of the gadwall in the IUCN Red List?",
+    "doc_id": "gadwall--conservation--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How has the population of gadwalls changed over the last several decades?",
+    "doc_id": "gadwall--conservation--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are gadwalls commonly hunted, and if so, how many are shot each year?",
+    "doc_id": "gadwall--conservation--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these ducks prefer to live in?",
+    "doc_id": "mallard--summary--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a green head and brown-speckled body; could it be a male mallard?",
+    "doc_id": "mallard--summary--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What do mallards generally eat in their natural environment?",
+    "doc_id": "mallard--summary--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What characteristics can help me identify the duck that is commonly found across Europe and belongs to the Mareca genus?",
+    "doc_id": "eurasian-wigeon--summary--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the Eurasian wigeon a rare species to spot in the Netherlands?",
+    "doc_id": "eurasian-wigeon--summary--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the scientific name of the wigeon commonly observed in the Palearctic region?",
+    "doc_id": "eurasian-wigeon--summary--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of calls does the male make during its display?",
+    "doc_id": "gadwall--behaviour--2",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs does the female typically lay when nesting?",
+    "doc_id": "gadwall--behaviour--2",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What species might I see performing flight displays where males follow females?",
+    "doc_id": "gadwall--behaviour--2",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size and weight range should I expect for a dabbling duck I saw?",
+    "doc_id": "eurasian-wigeon--description--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a duck with a chestnut head and creamy crown—what species could it be?",
+    "doc_id": "eurasian-wigeon--description--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I differentiate between a male and female Eurasian wigeon based on their plumage?",
+    "doc_id": "eurasian-wigeon--description--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does this bird prefer for breeding in Europe?",
+    "doc_id": "eurasian-wigeon--distribution--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the Eurasian wigeon a common sight during the winter months in the UK?",
+    "doc_id": "eurasian-wigeon--distribution--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where does the Eurasian wigeon migrate to during the winter season?",
+    "doc_id": "eurasian-wigeon--distribution--0",
+    "species": "Eurasian wigeon",
+    "scientific_name": "Mareca penelope",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical weight range for a mallard duck?",
+    "doc_id": "mallard--summary--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs does a female mallard usually lay, and what do they look like?",
+    "doc_id": "mallard--summary--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the significance of the mallard in relation to domestic duck breeds?",
+    "doc_id": "mallard--summary--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the key physical characteristics that distinguish the male mallard from the female?",
+    "doc_id": "mallard--description--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a medium-large duck with a green head and white collar; could it be a mallard?",
+    "doc_id": "mallard--description--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How heavy can a mallard duck get compared to other dabbling ducks?",
+    "doc_id": "mallard--description--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does the bird I saw prefer, and does it usually feed with its head submerged?",
+    "doc_id": "gadwall--behaviour--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a duck that seemed to dive for food; is it common for Gadwalls to do this?",
+    "doc_id": "gadwall--behaviour--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the social behavior of Gadwalls outside of their breeding season?",
+    "doc_id": "gadwall--behaviour--0",
+    "species": "Gadwall",
+    "scientific_name": "Mareca strepera",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of a male mallard compared to a female?",
+    "doc_id": "mallard--description--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a purple-blue wing area and white edges; could it be a mallard?",
+    "doc_id": "mallard--description--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell if a duckling is male or female as it matures?",
+    "doc_id": "mallard--description--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are some impacts of domestic and feral ducks on the wild populations of a certain species?",
+    "doc_id": "mallard--summary--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Which waterfowl species is known for its adaptability to urban environments and is categorized as an invasive species in some areas?",
+    "doc_id": "mallard--summary--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the conservation status of the mallard compare to other waterfowl species?",
+    "doc_id": "mallard--summary--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What colors and features should I look for to identify a mallard?",
+    "doc_id": "mallard--description--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with purple-blue feathers and white edges; could it be a mallard?",
+    "doc_id": "mallard--description--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Do both male and female mallards have similar plumage?",
+    "doc_id": "mallard--description--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are some characteristics that differentiate female mallards from other similar-looking ducks?",
+    "doc_id": "mallard--description--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you explain the significance of the Greenland mallard in relation to Bergmann's Rule?",
+    "doc_id": "mallard--description--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What variations in plumage can be found in domestic mallards?",
+    "doc_id": "mallard--description--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck is commonly found across various regions including North America and parts of Europe?",
+    "doc_id": "mallard--distribution-and-habitat--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a distinctive green head and orange bill; could it be the mallard?",
+    "doc_id": "mallard--distribution-and-habitat--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do mallards typically migrate during the winter months?",
+    "doc_id": "mallard--distribution-and-habitat--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What season do Mallards typically form pairs before nesting?",
+    "doc_id": "mallard--breeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do female Mallards protect their nests from predators?",
+    "doc_id": "mallard--breeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are Mallards known to nest in locations other than the ground?",
+    "doc_id": "mallard--breeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of food do these birds typically eat?",
+    "doc_id": "mallard--feeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a bird that seemed to eat a lot of plants and seeds; could it be a mallard?",
+    "doc_id": "mallard--feeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the diet of male and female mallards differ during the breeding season?",
+    "doc_id": "mallard--feeding--0",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of environments do mallards prefer for their habitat?",
+    "doc_id": "mallard--distribution-and-habitat--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a green head near a pond in a park; could it be a mallard?",
+    "doc_id": "mallard--distribution-and-habitat--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are mallards found in both freshwater and saltwater areas?",
+    "doc_id": "mallard--distribution-and-habitat--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of food do these ducks typically consume, especially during migration?",
+    "doc_id": "mallard--feeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some ducks feeding near the water; could they be hunting small birds?",
+    "doc_id": "mallard--feeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the nesting behavior of the Mallard, and do they always nest near water?",
+    "doc_id": "mallard--feeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of birds are known to lay their eggs in the nests of mallards?",
+    "doc_id": "mallard--breeding--5",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck that seemed to be chasing another male; could this behavior be typical for mallards?",
+    "doc_id": "mallard--breeding--5",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What happens to mallard nests when they are targeted by brood parasites?",
+    "doc_id": "mallard--breeding--5",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the unique adaptations of the mallard that help it retain heat?",
+    "doc_id": "mallard--description--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Why does the mallard have a smaller bill compared to other ducks found further south?",
+    "doc_id": "mallard--description--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you explain the significance of the mallard's genetic variability in relation to its plumage?",
+    "doc_id": "mallard--description--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What aggressive behaviors do mallards exhibit during their breeding season?",
+    "doc_id": "mallard--breeding--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a female duck with her ducklings in November; could that be a mallard?",
+    "doc_id": "mallard--breeding--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do male and female mallards differ in their fighting behavior?",
+    "doc_id": "mallard--breeding--3",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What color are the eggs laid by the duck species that can often be found nesting in trees and other structures?",
+    "doc_id": "mallard--breeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for ducklings of the species that is commonly seen in urban areas to become fully fledged?",
+    "doc_id": "mallard--breeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Why might ducklings have difficulty following their mother to water after hatching?",
+    "doc_id": "mallard--breeding--1",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What happens to ducklings that are not part of a mallard's brood?",
+    "doc_id": "mallard--breeding--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do young mallards learn their migratory routes?",
+    "doc_id": "mallard--breeding--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is it common for mallards to breed more than once in a season?",
+    "doc_id": "mallard--breeding--2",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What aggressive behavior do male ducks exhibit towards females during the breeding season?",
+    "doc_id": "mallard--breeding--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you explain what 'Attempted Rape Flight' refers to in the context of mallards?",
+    "doc_id": "mallard--breeding--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Have there been any unusual or notable behaviors documented among male mallards during courtship?",
+    "doc_id": "mallard--breeding--4",
+    "species": "Mallard",
+    "scientific_name": "Anas platyrhynchos",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of sound does the male Northern Pintail make?",
+    "doc_id": "northern-pintail--summary--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with drab brown feathers in a wetland; what type of duck could it be?",
+    "doc_id": "northern-pintail--summary--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does human activity affect the Northern Pintail population?",
+    "doc_id": "northern-pintail--summary--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What behaviors do male ducks exhibit when courting a female during mating season?",
+    "doc_id": "northern-pintail--breeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the female prepare for mating in the water?",
+    "doc_id": "northern-pintail--breeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the mating process like for Northern pintails?",
+    "doc_id": "northern-pintail--breeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of duck has a chocolate-brown head and a white breast with a stripe on its neck?",
+    "doc_id": "northern-pintail--description--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large duck with a slender body and a longer neck; could it be the northern pintail?",
+    "doc_id": "northern-pintail--description--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the northern pintail larger than the mallard, and how do their sizes compare?",
+    "doc_id": "northern-pintail--description--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitats does the duck I observed prefer for breeding?",
+    "doc_id": "northern-pintail--distribution-and-habitat--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Could you tell me about a duck species that migrates to tropical regions during winter?",
+    "doc_id": "northern-pintail--distribution-and-habitat--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a dabbling duck with a long neck and pointed tail; what might it be?",
+    "doc_id": "northern-pintail--distribution-and-habitat--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the identifying features of the male Northern pintail, particularly regarding its tail?",
+    "doc_id": "northern-pintail--description--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can you distinguish the adult female Northern pintail from the male?",
+    "doc_id": "northern-pintail--description--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What differences exist between juvenile Northern pintails and adult females?",
+    "doc_id": "northern-pintail--description--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of nesting behavior do the female birds exhibit during breeding season?",
+    "doc_id": "northern-pintail--breeding--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long does it take for the eggs of the northern pintail to hatch?",
+    "doc_id": "northern-pintail--breeding--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What do the young chicks feed on after they are led to the water by their mother?",
+    "doc_id": "northern-pintail--breeding--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of feeding behavior do some ducks exhibit in shallow water during the evening?",
+    "doc_id": "northern-pintail--feeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the long neck of certain dabbling ducks help them find food?",
+    "doc_id": "northern-pintail--feeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What do northern pintails primarily eat during the winter season?",
+    "doc_id": "northern-pintail--feeding--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of the male and female of this duck species when observed in flight?",
+    "doc_id": "northern-pintail--description--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a long neck and a distinctive swimming position; what could it be?",
+    "doc_id": "northern-pintail--description--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the call of the male Northern pintail differ from that of the female?",
+    "doc_id": "northern-pintail--description--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of bird experienced significant population decline due to avian botulism outbreaks in the late 1990s?",
+    "doc_id": "northern-pintail--status--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is there any international agreement that specifically protects the northern pintail?",
+    "doc_id": "northern-pintail--status--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the conservation status of the northern pintail under CITES?",
+    "doc_id": "northern-pintail--status--1",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical fledging period for chicks of the bird that has a long neck and pointed tail?",
+    "doc_id": "northern-pintail--breeding--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How long do the young remain with their mother after they hatch?",
+    "doc_id": "northern-pintail--breeding--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the maximum recorded lifespan of a Northern pintail in the Netherlands?",
+    "doc_id": "northern-pintail--breeding--2",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the size and weight characteristics of the small dabbling duck I observed?",
+    "doc_id": "eurasian-teal--description--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Could you tell me about the bill length of the Eurasian teal?",
+    "doc_id": "eurasian-teal--description--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the wingspan of the green-winged teal compare to other ducks?",
+    "doc_id": "eurasian-teal--description--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What small dabbling duck is commonly found in wetlands and has a blue-green color associated with its name?",
+    "doc_id": "eurasian-teal--summary--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any specific feeding habits or food sources that the Eurasian teal prefers?",
+    "doc_id": "eurasian-teal--summary--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Why is the North American green-winged teal sometimes classified as a subspecies of the Eurasian teal?",
+    "doc_id": "eurasian-teal--summary--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of duck has long central tail feathers and a striking coloration in males?",
+    "doc_id": "northern-pintail--summary--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a chocolate-colored head and a white stripe on its neck. What species could it be?",
+    "doc_id": "northern-pintail--summary--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the differences in plumage between the male and female Northern Pintail?",
+    "doc_id": "northern-pintail--summary--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the distinguishing features of the male green-winged teal during breeding season?",
+    "doc_id": "eurasian-teal--description--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a small duck with a yellowish-brown body and dark wings; could it be a female green-winged teal?",
+    "doc_id": "eurasian-teal--description--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do the immature green-winged teal compare in appearance to the adult females?",
+    "doc_id": "eurasian-teal--description--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the key features to identify a small duck with a distinctive iridescent green patch on its head and a greyish body?",
+    "doc_id": "eurasian-teal--description--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the coloration and markings of the Green-winged Teal drake in breeding plumage?",
+    "doc_id": "eurasian-teal--description--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What size and wing span can I expect from a Green-winged Teal?",
+    "doc_id": "eurasian-teal--description--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What species has a large range of 41,900,000 km2 and a population around 4.8 million?",
+    "doc_id": "northern-pintail--status--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a duck with a long neck and pointed tail; what could it be?",
+    "doc_id": "northern-pintail--status--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the northern pintail considered endangered in the Netherlands or just in Europe?",
+    "doc_id": "northern-pintail--status--0",
+    "species": "Northern pintail",
+    "scientific_name": "Anas acuta",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What regions in Europe do certain teal species breed and winter?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there areas where the green-winged teal can be found year-round?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you explain the seasonal population changes of the green-winged teal in places like the UK and Ireland?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What small bird has a brown upper body and a yellow underside with a notable yellow supercilium?",
+    "doc_id": "eurasian-teal--description--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you describe the bill color differences between male and female green-winged teals?",
+    "doc_id": "eurasian-teal--description--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of vocalizations can be expected from the male and female green-winged teal?",
+    "doc_id": "eurasian-teal--description--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where can I find high concentrations of the green-winged teal during winter?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What regions are known for the year-round presence of the green-winged teal?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a small duck with distinctive green wing markings; could it be a green-winged teal?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the feeding habits of this small bird during different seasons?",
+    "doc_id": "eurasian-teal--behaviour--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the nesting behavior of the green-winged teal differ from other ducks?",
+    "doc_id": "eurasian-teal--behaviour--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What is the typical clutch size for the green-winged teal and how long does it take for the eggs to hatch?",
+    "doc_id": "eurasian-teal--behaviour--1",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What factors are contributing to the slow migration of the teal species observed in the Netherlands?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the population of the Eurasian teal in Europe compare to that in other regions like the Mediterranean?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the green-winged teal considered a species at risk, and what is its current conservation status?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--3",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of teal is frequently seen along the coasts of North America and in Italy during winter?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I observed a small duck with green wings. Could it be a green-winged teal?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "When do green-winged teals typically leave their wintering grounds?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--2",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does this dabbling duck prefer during the breeding season?",
+    "doc_id": "eurasian-teal--behaviour--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a small duck with a fast, twisting flight pattern; what species could it be?",
+    "doc_id": "eurasian-teal--behaviour--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the green-winged teal primarily eat during the winter months?",
+    "doc_id": "eurasian-teal--behaviour--0",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of calls do male green-winged teals make, and how would you describe their volume?",
+    "doc_id": "eurasian-teal--description--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How can I tell the difference between a male green-winged teal in breeding plumage and other similar species?",
+    "doc_id": "eurasian-teal--description--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What features should I look for to identify female green-winged teals or those in eclipse plumage?",
+    "doc_id": "eurasian-teal--description--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What medium-sized diving duck is commonly found in the Palearctic region?",
+    "doc_id": "common-pochard--summary--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where does the common pochard typically breed?",
+    "doc_id": "common-pochard--summary--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What are the wintering habits of the common pochard in relation to its breeding areas?",
+    "doc_id": "common-pochard--summary--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these ducks prefer for breeding?",
+    "doc_id": "common-pochard--distribution-and-habitat--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are common pochards often seen in the Netherlands during winter?",
+    "doc_id": "common-pochard--distribution-and-habitat--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Where do common pochards typically breed in Europe?",
+    "doc_id": "common-pochard--distribution-and-habitat--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the male red-crested pochard look like, especially in terms of color and markings?",
+    "doc_id": "red-crested-pochard--summary--0",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a large diving duck with a rounded orange head and a red bill. Could it be a red-crested pochard?",
+    "doc_id": "red-crested-pochard--summary--0",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are there any distinctive calls made by the male or female red-crested pochard that I might recognize?",
+    "doc_id": "red-crested-pochard--summary--0",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat do these gregarious birds prefer during winter?",
+    "doc_id": "common-pochard--ecology--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How fast can the Common Pochard fly when in direct flight?",
+    "doc_id": "common-pochard--ecology--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are these birds often seen alone or in groups during the colder months?",
+    "doc_id": "common-pochard--ecology--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What does the male common pochard look like in terms of color and markings?",
+    "doc_id": "common-pochard--description--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a medium-sized diving duck with a sloping forehead and a relatively long bill; could it be the common pochard?",
+    "doc_id": "common-pochard--description--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the appearance of female common pochards differ from males, especially regarding their iris color?",
+    "doc_id": "common-pochard--description--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What types of food do these diving birds eat when foraging underwater?",
+    "doc_id": "common-pochard--food-and-feeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some ducks feeding at night; do they typically feed during this time?",
+    "doc_id": "common-pochard--food-and-feeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How does the feeding behavior of common pochards change when they are around swans?",
+    "doc_id": "common-pochard--food-and-feeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of habitat does the small duck with green wing markings prefer?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Is the Eurasian teal considered a species at risk, or is it stable in population?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Can you tell me about the conservation status of the green-winged teal in Europe?",
+    "doc_id": "eurasian-teal--distribution-and-habitat--4",
+    "species": "Green-winged teal",
+    "scientific_name": "Anas crecca",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What type of nesting behavior does the female common pochard exhibit?",
+    "doc_id": "common-pochard--breeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How many eggs does a female common pochard typically lay in a clutch?",
+    "doc_id": "common-pochard--breeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What do the eggs of the common pochard look like and how long does it take for them to hatch?",
+    "doc_id": "common-pochard--breeding--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of calls do male and female red-crested pochards make?",
+    "doc_id": "red-crested-pochard--summary--1",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw some ducks nesting near a lake; what do their eggs look like?",
+    "doc_id": "red-crested-pochard--summary--1",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "Are red-crested pochards commonly found in the British Isles, and how did they get there?",
+    "doc_id": "red-crested-pochard--summary--1",
+    "species": "Red-crested pochard",
+    "scientific_name": "Netta rufina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "What kind of sounds do female ducks make when they feel threatened?",
+    "doc_id": "common-pochard--voice--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "I saw a male duck that was mostly quiet but made a soft whistling sound during courtship. What species could it be?",
+    "doc_id": "common-pochard--voice--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  },
+  {
+    "question": "How do the calls of ducklings differ from those of Anas ducklings?",
+    "doc_id": "common-pochard--voice--0",
+    "species": "Common pochard",
+    "scientific_name": "Aythya ferina",
+    "source": "wikipedia_chunk"
+  }
+]

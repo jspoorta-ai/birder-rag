@@ -1,5 +1,5 @@
 """
-Shared retrieval interface both backends implement, so Day 2's evaluation
+Shared retrieval interface both backends implement, so the evaluation
 script can swap keyword/vector/hybrid retrieval without touching the eval
 logic itself.
 

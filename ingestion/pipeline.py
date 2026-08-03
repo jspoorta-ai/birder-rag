@@ -3,8 +3,8 @@ dlt-orchestrated ingestion pipeline for the Dutch Birds RAG assistant.
 
 Fetches/parses each source (Wikipedia, IOC Multilingual names, BIRDBASE and
 AVONET traits), loads them into a dlt-managed duckdb dataset, joins them by
-scientific name, and writes the two committed data/*.json files the Day-2
-indexing step consumes, plus a small join-mismatch report.
+scientific name, and writes the two committed data/*.json files the
+retrieval indexing step consumes, plus a small join-mismatch report.
 
 Run:
     uv run python -m ingestion.pipeline --limit 120
@@ -92,11 +92,10 @@ def run_dlt_load(
 ) -> None:
     """Load every extracted/joined source into a dlt-managed duckdb dataset.
 
-    This is the "automated ingestion with a special tool" step for the
-    rubric: dlt owns schema inference, normalization, and loading. Fetching
-    and joining happen in plain Python above so the merge logic stays
-    testable without dlt or real xlsx files (see ingestion/traits.py); dlt's
-    job here is materializing the results, not driving the fetch.
+    dlt owns schema inference, normalization, and loading. Fetching and
+    joining happen in plain Python above so the merge logic stays testable
+    without dlt or real xlsx files (see ingestion/traits.py); dlt's job here
+    is materializing the results, not driving the fetch.
     """
     Path(DLT_DUCKDB_PATH).parent.mkdir(parents=True, exist_ok=True)
 

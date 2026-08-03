@@ -22,7 +22,7 @@ WIKI_API = "https://en.wikipedia.org/w/api.php"
 LIST_PAGE = "List of birds of the European Netherlands"
 
 # Wikipedia's API policy requires a descriptive User-Agent with contact info.
-USER_AGENT = "DutchBirdsRAG/1.0 (LLM Zoomcamp capstone project; contact: jspoorta@gmail.com)"
+USER_AGENT = "DutchBirdsRAG/1.0 (bird identification RAG assistant; contact: jspoorta@gmail.com)"
 
 # Sections worth indexing. Everything else (References, External links,
 # Gallery, See also, Taxonomy trivia) is noise for identification questions.

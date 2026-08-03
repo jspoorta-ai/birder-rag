@@ -7,7 +7,7 @@ Run:
 minsearch has no persistence - MinsearchIndex is cheap to rebuild in-process
 each run (a few hundred ms for ~1000 docs), so there's nothing to "build" for
 it ahead of time; this script's main job is populating the local Qdrant
-store (`.qdrant_local/`, gitignored) once so later runs (e.g. the Day 2
+store (`.qdrant_local/`, gitignored) once so later runs (e.g. the
 evaluation script) don't re-embed everything from scratch.
 """
 

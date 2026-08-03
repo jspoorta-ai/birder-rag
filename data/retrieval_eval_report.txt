@@ -1,0 +1,5 @@
+Retrieval evaluation - top-5, 600 ground-truth questions
+
+minsearch (keyword)    hit_rate=0.632  mrr=0.431
+qdrant (vector)        hit_rate=0.747  mrr=0.586
+hybrid (RRF)           hit_rate=0.737  mrr=0.539
