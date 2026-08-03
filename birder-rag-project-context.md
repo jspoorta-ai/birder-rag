@@ -56,10 +56,6 @@ Target is to use best practices and to achieve 18/18 score.
   generation latency tracing inside the RAG pipeline. Not a replacement for
   the Postgres-backed feedback/monitoring dashboard — see "Current state".
 
-Resolved versions at time of writing: minsearch 0.2.0, qdrant-client 1.18.0,
-fastembed 0.8.0, openai 2.48.0, streamlit 1.60.0, psycopg2-binary 2.9.12,
-dlt 1.29.1, opentelemetry-api/sdk 1.44.0.
-
 ## Current state
 
 The project is complete: ingestion → retrieval (keyword + vector + hybrid) →
