@@ -4,7 +4,37 @@
       "Bash(docker exec *)",
       "Bash(curl -s -u admin:admin http://localhost:3000/api/datasources)",
       "Bash(curl -s -u admin:admin http://localhost:3000/api/search?type=dash-db)",
-      "Bash(curl -s -u admin:admin -X POST http://localhost:3000/api/ds/query -H 'Content-Type: application/json' -d '{ *)"
+      "Bash(curl -s -u admin:admin -X POST http://localhost:3000/api/ds/query -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(rm -rf /tmp/claude-1000/-workspaces-birder-rag/c7c50463-3336-431f-8994-a2512c3ea71c/scratchpad/clean-clone-test)",
+      "Bash(git clone *)",
+      "Bash(SCRATCH=/tmp/claude-1000/-workspaces-birder-rag/c7c50463-3336-431f-8994-a2512c3ea71c/scratchpad *)",
+      "Bash(curl -s -o /dev/null -w \"app HTTP %{http_code}\\\\n\" http://localhost:8502)",
+      "Bash(curl -s http://localhost:6335/collections)",
+      "Bash(curl -s http://localhost:3201/status/version)",
+      "Bash(curl -s -u admin:admin http://localhost:3001/api/health)",
+      "Bash(curl -s -u admin:admin http://localhost:3001/api/datasources)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\([x['name'] for x in d]\\)\")",
+      "Bash(curl -s -u admin:admin http://localhost:3001/api/search?type=dash-db)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\([x['title'] for x in d]\\)\")",
+      "Bash(curl -sv -u admin:admin http://localhost:3001/api/health)",
+      "Bash(curl -s -u admin:admin \"http://localhost:3001/api/search?type=dash-db\")",
+      "Bash(curl -s -G \"http://localhost:3201/api/search\" --data-urlencode 'q={resource.service.name=\"birder-rag\"}')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(len\\(d['traces']\\), 'traces found'\\); print\\(d['traces'][0]['rootTraceName'] if d['traces'] else None\\)\")",
+      "Bash(docker image *)",
+      "Bash(python3 -c \"import json,sys; print\\([x['name'] for x in json.load\\(sys.stdin\\)]\\)\")",
+      "Bash(chmod +x /workspaces/birder-rag/.scratch/verify_clean_clone.sh)",
+      "Bash(bash -n /workspaces/birder-rag/.scratch/verify_clean_clone.sh)",
+      "Bash(pstree -p 65635)",
+      "Bash(ps --ppid 65635 -o pid,cmd)",
+      "Bash(kill -TERM 65635)",
+      "Bash(ls -la ~/.dlt/pipelines/birder_rag_ingest/ 2>&1 | head -10 *)",
+      "Read(//home/codespace/.dlt/pipelines/birder_rag_ingest/**)",
+      "Read(//home/codespace/.dlt/pipelines/birder_rag_ingest/.dlt/**)",
+      "Bash(python3 -c ' *)"
+    ],
+    "additionalDirectories": [
+      "/workspaces/birder-rag",
+      "/tmp/claude-1000/-workspaces-birder-rag/c7c50463-3336-431f-8994-a2512c3ea71c/scratchpad"
     ]
   }
 }

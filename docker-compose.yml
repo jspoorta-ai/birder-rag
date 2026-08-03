@@ -31,6 +31,11 @@ services:
 
   grafana:
     image: grafana/grafana:latest
+    # Runs as root so the bind-mounted provisioning/ and dashboards/ directories
+    # are readable regardless of host directory permission bits - git doesn't
+    # track directory permissions, so a fresh clone's bits depend entirely on
+    # the checking-out user's umask, not anything this repo can pin.
+    user: "0:0"
     environment:
       GF_SECURITY_ADMIN_PASSWORD: admin
       GF_AUTH_ANONYMOUS_ENABLED: "true"
