@@ -18,6 +18,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from pydantic import BaseModel
 
+from monitoring.tracing import get_tracer
 from rag.prompts import PROMPT_VARIANTS, build_messages
 from retrieval.base import RetrievalIndex
 
@@ -63,12 +64,22 @@ def answer_question(
     client: OpenAI | None = None,
 ) -> RAGAnswer:
     start = time.perf_counter()
+    tracer = get_tracer()
 
-    results = index.search(query, limit=limit, filters=filters)
-    messages = build_messages(query, results, prompt_variant)
+    with tracer.start_as_current_span("answer_question") as span:
+        span.set_attribute("prompt_variant", prompt_variant)
+        span.set_attribute("model", model)
 
-    client = client or OpenAI()
-    response = client.chat.completions.create(model=model, messages=messages, temperature=0.2)
+        with tracer.start_as_current_span("retrieval"):
+            results = index.search(query, limit=limit, filters=filters)
+
+        messages = build_messages(query, results, prompt_variant)
+
+        client = client or OpenAI()
+        with tracer.start_as_current_span("generation"):
+            response = client.chat.completions.create(model=model, messages=messages, temperature=0.2)
+
+        span.set_attribute("result_count", len(results))
 
     elapsed_ms = (time.perf_counter() - start) * 1000
 
@@ -102,7 +113,7 @@ def main() -> int:
     parser.add_argument("query", type=str)
     parser.add_argument("--backend", choices=["minsearch", "qdrant"], default="minsearch")
     parser.add_argument("--limit", type=int, default=5)
-    parser.add_argument("--variant", choices=list(PROMPT_VARIANTS), default="concise")
+    parser.add_argument("--variant", choices=list(PROMPT_VARIANTS), default=DEFAULT_PROMPT_VARIANT)
     parser.add_argument("--model", type=str, default=DEFAULT_MODEL)
     args = parser.parse_args()
 

@@ -1,0 +1,24 @@
+apiVersion: 1
+
+datasources:
+  - name: Postgres
+    uid: pg-birder
+    type: postgres
+    access: proxy
+    url: postgres:5432
+    database: birder
+    user: birder
+    isDefault: true
+    secureJsonData:
+      password: birder
+    jsonData:
+      sslmode: disable
+      postgresVersion: 1600
+
+  - name: Tempo
+    uid: tempo-birder
+    type: tempo
+    access: proxy
+    url: http://tempo:3200
+    jsonData:
+      httpMethod: GET

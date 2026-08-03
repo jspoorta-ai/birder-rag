@@ -1,0 +1,85 @@
+{
+  "title": "Birder RAG",
+  "uid": "birder-rag",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "refresh": "30s",
+  "time": { "from": "now-7d", "to": "now" },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Feedback split",
+      "type": "piechart",
+      "gridPos": { "h": 8, "w": 8, "x": 0, "y": 0 },
+      "datasource": { "type": "postgres", "uid": "pg-birder" },
+      "targets": [
+        {
+          "datasource": { "type": "postgres", "uid": "pg-birder" },
+          "format": "table",
+          "rawSql": "SELECT feedback, COUNT(*) AS count FROM query_log WHERE feedback IS NOT NULL GROUP BY feedback",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Queries over time",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 16, "x": 8, "y": 0 },
+      "datasource": { "type": "postgres", "uid": "pg-birder" },
+      "targets": [
+        {
+          "datasource": { "type": "postgres", "uid": "pg-birder" },
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroup(created_at, '1h') AS time, COUNT(*) AS queries FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Avg response time (ms)",
+      "type": "stat",
+      "gridPos": { "h": 8, "w": 8, "x": 0, "y": 8 },
+      "datasource": { "type": "postgres", "uid": "pg-birder" },
+      "targets": [
+        {
+          "datasource": { "type": "postgres", "uid": "pg-birder" },
+          "format": "table",
+          "rawSql": "SELECT AVG(response_time_ms) AS avg_response_time_ms FROM query_log WHERE $__timeFilter(created_at)",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cost per query over time (USD)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 16, "x": 8, "y": 8 },
+      "datasource": { "type": "postgres", "uid": "pg-birder" },
+      "targets": [
+        {
+          "datasource": { "type": "postgres", "uid": "pg-birder" },
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroup(created_at, '1h') AS time, AVG(cost_usd) AS avg_cost_usd FROM query_log WHERE $__timeFilter(created_at) GROUP BY 1 ORDER BY 1",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Relevance (top match score) distribution",
+      "type": "histogram",
+      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 16 },
+      "datasource": { "type": "postgres", "uid": "pg-birder" },
+      "targets": [
+        {
+          "datasource": { "type": "postgres", "uid": "pg-birder" },
+          "format": "table",
+          "rawSql": "SELECT top_score FROM query_log WHERE top_score IS NOT NULL",
+          "refId": "A"
+        }
+      ]
+    }
+  ]
+}

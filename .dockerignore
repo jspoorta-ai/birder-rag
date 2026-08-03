@@ -1,0 +1,10 @@
+.venv
+.git
+.qdrant_local
+.dlt_pipeline
+.pytest_cache
+.scratch
+.claude
+__pycache__
+*.pyc
+data/raw
