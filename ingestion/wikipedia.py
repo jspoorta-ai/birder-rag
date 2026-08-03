@@ -11,6 +11,7 @@ the pipeline glue in ingestion.pipeline.
 
 from __future__ import annotations
 
+import os
 import re
 
 import requests
@@ -21,8 +22,12 @@ from ingestion.models import Chunk
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 LIST_PAGE = "List of birds of the European Netherlands"
 
-# Wikipedia's API policy requires a descriptive User-Agent with contact info.
-USER_AGENT = "DutchBirdsRAG/1.0 (bird identification RAG assistant; contact: jspoorta@gmail.com)"
+
+def _user_agent() -> str:
+    # Wikipedia's API policy requires a descriptive User-Agent with contact
+    # info. Read from CONTACT_EMAIL (see .env.example).
+    email = os.environ.get("CONTACT_EMAIL", "no-email-provided")
+    return f"DutchBirdsRAG/1.0 (bird identification RAG assistant; contact: {email})"
 
 # Sections worth indexing. Everything else (References, External links,
 # Gallery, See also, Taxonomy trivia) is noise for identification questions.
@@ -65,7 +70,7 @@ MIN_CHUNK_CHARS = 200
 
 def make_session() -> requests.Session:
     session = requests.Session()
-    session.headers.update({"User-Agent": USER_AGENT})
+    session.headers.update({"User-Agent": _user_agent()})
     return session
 
 

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import io
 import math
+import os
 import re
 
 import pandas as pd
@@ -21,8 +22,13 @@ import requests
 
 from ingestion.models import MigratoryStatus, SourceFlags, SpeciesTraits
 
-IOC_USER_AGENT = "birder-rag-ingest/1.0 (jspoorta@gmail.com)"
 IOC_MULTILING_URL = "https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx"
+
+
+def _ioc_user_agent() -> str:
+    # Read from CONTACT_EMAIL (see .env.example).
+    email = os.environ.get("CONTACT_EMAIL", "no-email-provided")
+    return f"birder-rag-ingest/1.0 ({email})"
 
 BIRDBASE_SHEET = "Data"
 BIRDBASE_HEADER_ROW = 1  # two-row header; row 0 is group labels
@@ -84,7 +90,7 @@ def _read_excel_source(source: str) -> pd.ExcelFile:
     `requests` into an in-memory buffer rather than handed to pandas directly.
     """
     if source.startswith("http://") or source.startswith("https://"):
-        resp = requests.get(source, headers={"User-Agent": IOC_USER_AGENT}, timeout=30)
+        resp = requests.get(source, headers={"User-Agent": _ioc_user_agent()}, timeout=30)
         resp.raise_for_status()
         return pd.ExcelFile(io.BytesIO(resp.content))
     return pd.ExcelFile(source)

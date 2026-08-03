@@ -26,12 +26,16 @@ Notes learned so far (2026-07-26):
 from __future__ import annotations
 
 import io
+import os
 import sys
 
 import pandas as pd
 import requests
 
-USER_AGENT = "birder-rag-inspect/1.0 (jspoorta@gmail.com)"
+# Read from CONTACT_EMAIL (see .env.example) rather than hardcoded, so the
+# maintainer's email isn't committed to source. Not loaded via dotenv here -
+# this is a one-off tool typically run standalone; export it manually if needed.
+USER_AGENT = f"birder-rag-inspect/1.0 ({os.environ.get('CONTACT_EMAIL', 'no-email-provided')})"
 
 
 def load_excel(path_or_url: str) -> pd.ExcelFile:

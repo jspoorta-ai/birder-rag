@@ -28,6 +28,7 @@ from typing import Callable
 
 import dlt
 import pandas as pd
+from dotenv import load_dotenv
 
 from ingestion import traits, wikipedia
 from ingestion.models import Chunk, SpeciesTraits
@@ -162,6 +163,8 @@ def export_outputs(
 
 
 def main() -> int:
+    load_dotenv()
+
     parser = argparse.ArgumentParser(description="Ingest Dutch bird species data via dlt.")
     parser.add_argument("--limit", type=int, default=120, help="Max number of species to ingest.")
     parser.add_argument("--output", type=Path, default=CHUNKS_OUTPUT_PATH)
